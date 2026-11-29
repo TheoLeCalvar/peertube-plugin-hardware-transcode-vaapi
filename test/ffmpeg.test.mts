@@ -22,6 +22,11 @@ import {
 import { ENCODERS, loadPlugin, VENDOR_AMD, VENDOR_INTEL, type BackendName } from './helpers/plugin.mts'
 
 const BACKENDS = Object.keys(ENCODERS) as BackendName[]
+
+/** "exit code N", or the signal when ffmpeg crashed (e.g. a VAAPI driver crashing at exit) */
+function exitReason(result: { status: number | null, signal: NodeJS.Signals | null }) {
+    return result.status === null ? `killed by ${result.signal}` : `exit code ${result.status}`
+}
 const ffmpegAvailable = hasFfmpeg()
 
 describe('options exist in ffmpeg', { skip: ffmpegAvailable ? false : `${FFMPEG} not found` }, () => {
@@ -129,7 +134,7 @@ describe('GPU transcoding', { skip: gpuBackends.length ? false : 'set TEST_GPU=v
             if (!available.has(codec[1])) continue
             const file = join(dir, `${name}.mp4`)
             const result = run(FFMPEG, ['-hide_banner', '-loglevel', 'error', '-y', '-f', 'lavfi', '-i', 'testsrc2=s=1920x1080:r=30:d=3', ...codec, file])
-            assert.equal(result.status, 0, result.stderr)
+            assert.equal(result.status, 0, `${exitReason(result)}\n${result.stderr}`)
             inputs[name] = file
         }
         assert.ok(inputs['h264-8bits'], 'libx264 is needed to create the test videos')
@@ -163,7 +168,7 @@ describe('GPU transcoding', { skip: gpuBackends.length ? false : 'set TEST_GPU=v
                             ...p.spawnCalls.map(c => `probe: ${c.command} ${c.args.join(' ')} -> ${c.process.exitCode}`),
                             ...p.logs.filter(l => /^Hardware decode (of|test)/.test(l.message)).map(l => l.message.slice(0, 300))
                         ]
-                        assert.equal(result.status, 0, `ffmpeg ${args.join(' ')}\n${result.stderr}\n${decodeLogs.join('\n')}`)
+                        assert.equal(result.status, 0, `${exitReason(result)}: ffmpeg ${args.join(' ')}\n${result.stderr}\n${decodeLogs.join('\n')}`)
 
                         const video = probe(output).streams.find((s: any) => s.codec_type === 'video')
                         assert.equal(video.codec_name, 'h264')
@@ -191,7 +196,7 @@ describe('GPU transcoding', { skip: gpuBackends.length ? false : 'set TEST_GPU=v
                 const outDir = mkdtempSync(join(dir, `live-${backend}-${hardwareDecode}-`))
                 const args = liveCommand({ encoder, input, outDir, streams })
                 const result = run(FFMPEG, args)
-                assert.equal(result.status, 0, `ffmpeg ${args.join(' ')}\n${result.stderr}`)
+                assert.equal(result.status, 0, `${exitReason(result)}: ffmpeg ${args.join(' ')}\n${result.stderr}`)
 
                 const files = readdirSync(outDir)
                 assert.ok(files.includes('master.m3u8'))

@@ -11,7 +11,7 @@ export const FFPROBE = process.env.FFPROBE_PATH || 'ffprobe'
 
 export function run(command: string, args: string[], timeout = 120_000) {
     const result = spawnSync(command, args, { encoding: 'utf8', timeout, maxBuffer: 64 * 1024 * 1024 })
-    return { status: result.status, stdout: result.stdout ?? '', stderr: result.stderr ?? '', error: result.error }
+    return { status: result.status, signal: result.signal, stdout: result.stdout ?? '', stderr: result.stderr ?? '', error: result.error }
 }
 
 export function hasFfmpeg() {
