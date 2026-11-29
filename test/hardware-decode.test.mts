@@ -1,7 +1,7 @@
 /**
  * Hardware decode: per-format probe with the real ffmpeg (mocked here), cache, fallback to software decode.
  */
-import { describe, it } from 'node:test'
+import { describe, it, type TestContext } from 'node:test'
 import assert from 'node:assert/strict'
 import { loadPlugin, videoProbe, VENDOR_INTEL, type ProbeResult } from './helpers/plugin.mts'
 
@@ -19,6 +19,17 @@ function load(t: any, probe: (args: string[]) => ProbeResult = () => 0, storedSe
     return loadPlugin(t, { storedSettings, probe, vendors: { renderD128: VENDOR_INTEL } })
 }
 
+/** Sets (or unsets) FFMPEG_PATH for the duration of the test */
+function setFfmpegPath(t: TestContext, value: string | undefined) {
+    const previous = process.env.FFMPEG_PATH
+    t.after(() => {
+        if (previous === undefined) delete process.env.FFMPEG_PATH
+        else process.env.FFMPEG_PATH = previous
+    })
+    if (value === undefined) delete process.env.FFMPEG_PATH
+    else process.env.FFMPEG_PATH = value
+}
+
 describe('hardware decode', () => {
     it('is disabled by default and never runs ffmpeg', async t => {
         const p = await loadPlugin(t)
@@ -28,6 +39,8 @@ describe('hardware decode', () => {
     })
 
     it('probes the input with the vaapi hardware pipeline', async t => {
+        // the CI sets FFMPEG_PATH for the static ffmpeg checks
+        setFfmpegPath(t, undefined)
         const p = await load(t)
         await p.vod('vaapi', { input: '/data/in.mp4' })
         assert.equal(p.spawnCalls.length, 1)
@@ -58,12 +71,7 @@ describe('hardware decode', () => {
     })
 
     it('uses FFMPEG_PATH when set, like PeerTube', async t => {
-        const previous = process.env.FFMPEG_PATH
-        process.env.FFMPEG_PATH = '/opt/ffmpeg/bin/ffmpeg'
-        t.after(() => {
-            if (previous === undefined) delete process.env.FFMPEG_PATH
-            else process.env.FFMPEG_PATH = previous
-        })
+        setFfmpegPath(t, '/opt/ffmpeg/bin/ffmpeg')
         const p = await load(t)
         await p.vod('vaapi')
         assert.equal(p.spawnCalls[0].command, '/opt/ffmpeg/bin/ffmpeg')
