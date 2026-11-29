@@ -512,6 +512,31 @@ function ignoreProbe(key : string, value : unknown) : unknown {
 }
 
 /**
+ * Base bitrate of a resolution. PeerTube also transcodes to heights that are not
+ * one of the configured tiers (the original resolution, e.g. 576p or a cropped 4K):
+ * their bitrate is interpolated linearly between the surrounding tiers, and clamped
+ * to the lowest / highest tier outside of them.
+ */
+function getBaseBitrate (resolution : number) : number {
+    const exactBitrate = pluginSettings.baseBitrate.get(resolution)
+    if (exactBitrate !== undefined) return exactBitrate
+
+    const tiers = [...pluginSettings.baseBitrate]
+        .filter(([height]) => height > VideoResolution.H_NOVIDEO)
+        .sort((a, b) => a[0] - b[0])
+    if (tiers.length === 0) return 0
+
+    const upperIndex = tiers.findIndex(([height]) => height > resolution)
+    if (upperIndex === 0) return tiers[0][1]
+    if (upperIndex === -1) return tiers[tiers.length - 1][1]
+
+    const [lowHeight, lowBitrate] = tiers[upperIndex - 1]
+    const [highHeight, highBitrate] = tiers[upperIndex]
+    const ratio = (resolution - lowHeight) / (highHeight - lowHeight)
+    return Math.floor(lowBitrate + ratio * (highBitrate - lowBitrate))
+}
+
+/**
  * Calculate the target bitrate based on video resolution and FPS.
  *
  * The calculation is based on two values:
@@ -521,7 +546,7 @@ function ignoreProbe(key : string, value : unknown) : unknown {
  * between these two points.
  */
 function getTargetBitrate (resolution : number, fps : number) : number {
-    const baseBitrate = pluginSettings.baseBitrate.get(resolution) || 0
+    const baseBitrate = getBaseBitrate(resolution)
     // The maximum bitrate, used when fps === VideoTranscodingFPS.MAX
     // Based on numbers from Youtube, 60 fps bitrate divided by 30 fps bitrate:
     //  720p: 2600 / 1750 = 1.49

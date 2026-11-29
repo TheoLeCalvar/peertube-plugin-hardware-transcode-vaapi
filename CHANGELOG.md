@@ -1,5 +1,11 @@
 # Changelog
 
+## Unreleased
+
+### Fixed
+
+- Videos whose height is not one of the bitrate tiers (e.g. 576p, or a cropped / ultrawide video between 1440p and 4K, kept at its original resolution) were encoded without a bitrate limit, producing files larger than the source, especially with `nvenc`. Their bitrate is now interpolated between the surrounding tiers. Reported by Carlos.
+
 ## 0.5.0 - 2026-10-13
 
 ### Added
