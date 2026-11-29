@@ -35,7 +35,7 @@ describe('vaapi backend', () => {
         assert.deepEqual(await p.vod('vaapi', { resolution: 720, fps: 30 }), {
             scaleFilter: { name: 'format=nv12,hwupload,scale_vaapi' },
             inputOptions: ['-vaapi_device /dev/dri/renderD128'],
-            outputOptions: ['-quality 4', '-b:v 2800000', '-bufsize 5600000']
+            outputOptions: ['-quality 4', '-b:v 2800000', '-bufsize:v 5600000']
         })
     })
 
@@ -44,7 +44,7 @@ describe('vaapi backend', () => {
         assert.deepEqual(await p.vod('vaapi', { resolution: 1080, fps: 30 }), {
             scaleFilter: { name: 'scale_vaapi=format=nv12,scale_vaapi' },
             inputOptions: ['-hwaccel vaapi', '-vaapi_device /dev/dri/renderD128', '-hwaccel_output_format vaapi'],
-            outputOptions: ['-quality 4', '-b:v 5200000', '-bufsize 10400000']
+            outputOptions: ['-quality 4', '-b:v 5200000', '-bufsize:v 10400000']
         })
     })
 
@@ -60,7 +60,7 @@ describe('vaapi backend', () => {
                 '-level:v:0 3.1',
                 '-g:v:0 60',
                 '-b:v:0 2800000',
-                '-bufsize 5600000'
+                '-bufsize:v:0 5600000'
             ]
         })
     })
@@ -77,7 +77,7 @@ describe('vaapi backend', () => {
                 '-level:v:0 3.1',
                 '-g:v:0 120',
                 '-b:v:0 2100000',
-                '-bufsize 4200000'
+                '-bufsize:v:0 4200000'
             ]
         })
     })
@@ -99,7 +99,7 @@ describe('nvenc backend', () => {
         `-rc:v${suffix} vbr`,
         `-b:v${suffix} ${bitrate}`,
         `-maxrate:v${suffix} ${bitrate}`,
-        `-bufsize ${bitrate * 2}`
+        `-bufsize:v${suffix} ${bitrate * 2}`
     ]
 
     it('VOD, software decode', async t => {
@@ -165,10 +165,20 @@ describe('common to all backends', () => {
                 const options = await p.live(backend, { streamNum: 2 })
                 for (const option of options.outputOptions!) {
                     const name = option.split(' ')[0]
-                    // -bufsize, -quality and -preset are not per-stream
-                    if (['-bufsize', '-quality', '-preset'].includes(name)) continue
+                    // -quality and -preset are not per-stream
+                    if (['-quality', '-preset'].includes(name)) continue
                     assert.match(name, /:v:2$/, option)
                 }
+            })
+
+            it('each live stream keeps its own -bufsize (ffmpeg applies the last unsuffixed one to all streams)', async t => {
+                const p = await loadPlugin(t, intel)
+                const bufsizes = []
+                for (const [streamNum, resolution] of [1080, 720, 360].entries()) {
+                    const options = await p.live(backend, { streamNum, resolution, fps: 30 })
+                    bufsizes.push(options.outputOptions!.filter(o => o.startsWith('-bufsize')))
+                }
+                assert.deepEqual(bufsizes, [['-bufsize:v:0 10400000'], ['-bufsize:v:1 5600000'], ['-bufsize:v:2 1560000']])
             })
 
             it('adds hardware init options only to the first stream of a live command', async t => {

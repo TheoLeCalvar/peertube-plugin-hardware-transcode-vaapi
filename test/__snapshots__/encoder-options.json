@@ -9,7 +9,7 @@
     "outputOptions": [
       "-quality 1",
       "-b:v 5200000",
-      "-bufsize 10400000"
+      "-bufsize:v 10400000"
     ]
   },
   "vaapi vendor=0x8086 decode=sw quality=quality vod 720p60": {
@@ -22,7 +22,7 @@
     "outputOptions": [
       "-quality 1",
       "-b:v 3919999",
-      "-bufsize 7839998"
+      "-bufsize:v 7839998"
     ]
   },
   "vaapi vendor=0x8086 decode=sw quality=quality vod 576p25": {
@@ -35,7 +35,7 @@
     "outputOptions": [
       "-quality 1",
       "-b:v 1885333",
-      "-bufsize 3770666"
+      "-bufsize:v 3770666"
     ]
   },
   "vaapi vendor=0x8086 decode=sw quality=quality live stream 0 1080p30": {
@@ -52,7 +52,7 @@
       "-level:v:0 3.1",
       "-g:v:0 60",
       "-b:v:0 5200000",
-      "-bufsize 10400000"
+      "-bufsize:v:0 10400000"
     ]
   },
   "vaapi vendor=0x8086 decode=sw quality=quality live stream 1 720p30": {
@@ -67,7 +67,7 @@
       "-level:v:1 3.1",
       "-g:v:1 60",
       "-b:v:1 2800000",
-      "-bufsize 5600000"
+      "-bufsize:v:1 5600000"
     ]
   },
   "vaapi vendor=0x8086 decode=sw quality=quality live stream 2 360p30": {
@@ -82,7 +82,7 @@
       "-level:v:2 3.1",
       "-g:v:2 60",
       "-b:v:2 780000",
-      "-bufsize 1560000"
+      "-bufsize:v:2 1560000"
     ]
   },
   "nvenc decode=sw quality=quality vod 1080p30": {
@@ -100,7 +100,7 @@
       "-rc:v vbr",
       "-b:v 5200000",
       "-maxrate:v 5200000",
-      "-bufsize 10400000"
+      "-bufsize:v 10400000"
     ]
   },
   "nvenc decode=sw quality=quality vod 720p60": {
@@ -118,7 +118,7 @@
       "-rc:v vbr",
       "-b:v 3919999",
       "-maxrate:v 3919999",
-      "-bufsize 7839998"
+      "-bufsize:v 7839998"
     ]
   },
   "nvenc decode=sw quality=quality vod 576p25": {
@@ -136,7 +136,7 @@
       "-rc:v vbr",
       "-b:v 1885333",
       "-maxrate:v 1885333",
-      "-bufsize 3770666"
+      "-bufsize:v 3770666"
     ]
   },
   "nvenc decode=sw quality=quality live stream 0 1080p30": {
@@ -156,7 +156,7 @@
       "-rc:v:0 vbr",
       "-b:v:0 5200000",
       "-maxrate:v:0 5200000",
-      "-bufsize 10400000"
+      "-bufsize:v:0 10400000"
     ]
   },
   "nvenc decode=sw quality=quality live stream 1 720p30": {
@@ -173,7 +173,7 @@
       "-rc:v:1 vbr",
       "-b:v:1 2800000",
       "-maxrate:v:1 2800000",
-      "-bufsize 5600000"
+      "-bufsize:v:1 5600000"
     ]
   },
   "nvenc decode=sw quality=quality live stream 2 360p30": {
@@ -190,7 +190,7 @@
       "-rc:v:2 vbr",
       "-b:v:2 780000",
       "-maxrate:v:2 780000",
-      "-bufsize 1560000"
+      "-bufsize:v:2 1560000"
     ]
   },
   "vaapi vendor=0x8086 decode=sw quality=balanced vod 1080p30": {
@@ -203,7 +203,7 @@
     "outputOptions": [
       "-quality 4",
       "-b:v 5200000",
-      "-bufsize 10400000"
+      "-bufsize:v 10400000"
     ]
   },
   "vaapi vendor=0x8086 decode=sw quality=balanced vod 720p60": {
@@ -216,7 +216,7 @@
     "outputOptions": [
       "-quality 4",
       "-b:v 3919999",
-      "-bufsize 7839998"
+      "-bufsize:v 7839998"
     ]
   },
   "vaapi vendor=0x8086 decode=sw quality=balanced vod 576p25": {
@@ -229,7 +229,7 @@
     "outputOptions": [
       "-quality 4",
       "-b:v 1885333",
-      "-bufsize 3770666"
+      "-bufsize:v 3770666"
     ]
   },
   "vaapi vendor=0x8086 decode=sw quality=balanced live stream 0 1080p30": {
@@ -246,7 +246,7 @@
       "-level:v:0 3.1",
       "-g:v:0 60",
       "-b:v:0 5200000",
-      "-bufsize 10400000"
+      "-bufsize:v:0 10400000"
     ]
   },
   "vaapi vendor=0x8086 decode=sw quality=balanced live stream 1 720p30": {
@@ -261,7 +261,7 @@
       "-level:v:1 3.1",
       "-g:v:1 60",
       "-b:v:1 2800000",
-      "-bufsize 5600000"
+      "-bufsize:v:1 5600000"
     ]
   },
   "vaapi vendor=0x8086 decode=sw quality=balanced live stream 2 360p30": {
@@ -276,7 +276,7 @@
       "-level:v:2 3.1",
       "-g:v:2 60",
       "-b:v:2 780000",
-      "-bufsize 1560000"
+      "-bufsize:v:2 1560000"
     ]
   },
   "nvenc decode=sw quality=balanced vod 1080p30": {
@@ -294,7 +294,7 @@
       "-rc:v vbr",
       "-b:v 5200000",
       "-maxrate:v 5200000",
-      "-bufsize 10400000"
+      "-bufsize:v 10400000"
     ]
   },
   "nvenc decode=sw quality=balanced vod 720p60": {
@@ -312,7 +312,7 @@
       "-rc:v vbr",
       "-b:v 3919999",
       "-maxrate:v 3919999",
-      "-bufsize 7839998"
+      "-bufsize:v 7839998"
     ]
   },
   "nvenc decode=sw quality=balanced vod 576p25": {
@@ -330,7 +330,7 @@
       "-rc:v vbr",
       "-b:v 1885333",
       "-maxrate:v 1885333",
-      "-bufsize 3770666"
+      "-bufsize:v 3770666"
     ]
   },
   "nvenc decode=sw quality=balanced live stream 0 1080p30": {
@@ -350,7 +350,7 @@
       "-rc:v:0 vbr",
       "-b:v:0 5200000",
       "-maxrate:v:0 5200000",
-      "-bufsize 10400000"
+      "-bufsize:v:0 10400000"
     ]
   },
   "nvenc decode=sw quality=balanced live stream 1 720p30": {
@@ -367,7 +367,7 @@
       "-rc:v:1 vbr",
       "-b:v:1 2800000",
       "-maxrate:v:1 2800000",
-      "-bufsize 5600000"
+      "-bufsize:v:1 5600000"
     ]
   },
   "nvenc decode=sw quality=balanced live stream 2 360p30": {
@@ -384,7 +384,7 @@
       "-rc:v:2 vbr",
       "-b:v:2 780000",
       "-maxrate:v:2 780000",
-      "-bufsize 1560000"
+      "-bufsize:v:2 1560000"
     ]
   },
   "vaapi vendor=0x8086 decode=sw quality=speed vod 1080p30": {
@@ -397,7 +397,7 @@
     "outputOptions": [
       "-quality 7",
       "-b:v 5200000",
-      "-bufsize 10400000"
+      "-bufsize:v 10400000"
     ]
   },
   "vaapi vendor=0x8086 decode=sw quality=speed vod 720p60": {
@@ -410,7 +410,7 @@
     "outputOptions": [
       "-quality 7",
       "-b:v 3919999",
-      "-bufsize 7839998"
+      "-bufsize:v 7839998"
     ]
   },
   "vaapi vendor=0x8086 decode=sw quality=speed vod 576p25": {
@@ -423,7 +423,7 @@
     "outputOptions": [
       "-quality 7",
       "-b:v 1885333",
-      "-bufsize 3770666"
+      "-bufsize:v 3770666"
     ]
   },
   "vaapi vendor=0x8086 decode=sw quality=speed live stream 0 1080p30": {
@@ -440,7 +440,7 @@
       "-level:v:0 3.1",
       "-g:v:0 60",
       "-b:v:0 5200000",
-      "-bufsize 10400000"
+      "-bufsize:v:0 10400000"
     ]
   },
   "vaapi vendor=0x8086 decode=sw quality=speed live stream 1 720p30": {
@@ -455,7 +455,7 @@
       "-level:v:1 3.1",
       "-g:v:1 60",
       "-b:v:1 2800000",
-      "-bufsize 5600000"
+      "-bufsize:v:1 5600000"
     ]
   },
   "vaapi vendor=0x8086 decode=sw quality=speed live stream 2 360p30": {
@@ -470,7 +470,7 @@
       "-level:v:2 3.1",
       "-g:v:2 60",
       "-b:v:2 780000",
-      "-bufsize 1560000"
+      "-bufsize:v:2 1560000"
     ]
   },
   "nvenc decode=sw quality=speed vod 1080p30": {
@@ -488,7 +488,7 @@
       "-rc:v vbr",
       "-b:v 5200000",
       "-maxrate:v 5200000",
-      "-bufsize 10400000"
+      "-bufsize:v 10400000"
     ]
   },
   "nvenc decode=sw quality=speed vod 720p60": {
@@ -506,7 +506,7 @@
       "-rc:v vbr",
       "-b:v 3919999",
       "-maxrate:v 3919999",
-      "-bufsize 7839998"
+      "-bufsize:v 7839998"
     ]
   },
   "nvenc decode=sw quality=speed vod 576p25": {
@@ -524,7 +524,7 @@
       "-rc:v vbr",
       "-b:v 1885333",
       "-maxrate:v 1885333",
-      "-bufsize 3770666"
+      "-bufsize:v 3770666"
     ]
   },
   "nvenc decode=sw quality=speed live stream 0 1080p30": {
@@ -544,7 +544,7 @@
       "-rc:v:0 vbr",
       "-b:v:0 5200000",
       "-maxrate:v:0 5200000",
-      "-bufsize 10400000"
+      "-bufsize:v:0 10400000"
     ]
   },
   "nvenc decode=sw quality=speed live stream 1 720p30": {
@@ -561,7 +561,7 @@
       "-rc:v:1 vbr",
       "-b:v:1 2800000",
       "-maxrate:v:1 2800000",
-      "-bufsize 5600000"
+      "-bufsize:v:1 5600000"
     ]
   },
   "nvenc decode=sw quality=speed live stream 2 360p30": {
@@ -578,7 +578,7 @@
       "-rc:v:2 vbr",
       "-b:v:2 780000",
       "-maxrate:v:2 780000",
-      "-bufsize 1560000"
+      "-bufsize:v:2 1560000"
     ]
   },
   "vaapi vendor=0x8086 decode=sw quality=driver-default vod 1080p30": {
@@ -590,7 +590,7 @@
     ],
     "outputOptions": [
       "-b:v 5200000",
-      "-bufsize 10400000"
+      "-bufsize:v 10400000"
     ]
   },
   "vaapi vendor=0x8086 decode=sw quality=driver-default vod 720p60": {
@@ -602,7 +602,7 @@
     ],
     "outputOptions": [
       "-b:v 3919999",
-      "-bufsize 7839998"
+      "-bufsize:v 7839998"
     ]
   },
   "vaapi vendor=0x8086 decode=sw quality=driver-default vod 576p25": {
@@ -614,7 +614,7 @@
     ],
     "outputOptions": [
       "-b:v 1885333",
-      "-bufsize 3770666"
+      "-bufsize:v 3770666"
     ]
   },
   "vaapi vendor=0x8086 decode=sw quality=driver-default live stream 0 1080p30": {
@@ -630,7 +630,7 @@
       "-level:v:0 3.1",
       "-g:v:0 60",
       "-b:v:0 5200000",
-      "-bufsize 10400000"
+      "-bufsize:v:0 10400000"
     ]
   },
   "vaapi vendor=0x8086 decode=sw quality=driver-default live stream 1 720p30": {
@@ -644,7 +644,7 @@
       "-level:v:1 3.1",
       "-g:v:1 60",
       "-b:v:1 2800000",
-      "-bufsize 5600000"
+      "-bufsize:v:1 5600000"
     ]
   },
   "vaapi vendor=0x8086 decode=sw quality=driver-default live stream 2 360p30": {
@@ -658,7 +658,7 @@
       "-level:v:2 3.1",
       "-g:v:2 60",
       "-b:v:2 780000",
-      "-bufsize 1560000"
+      "-bufsize:v:2 1560000"
     ]
   },
   "nvenc decode=sw quality=driver-default vod 1080p30": {
@@ -675,7 +675,7 @@
       "-rc:v vbr",
       "-b:v 5200000",
       "-maxrate:v 5200000",
-      "-bufsize 10400000"
+      "-bufsize:v 10400000"
     ]
   },
   "nvenc decode=sw quality=driver-default vod 720p60": {
@@ -692,7 +692,7 @@
       "-rc:v vbr",
       "-b:v 3919999",
       "-maxrate:v 3919999",
-      "-bufsize 7839998"
+      "-bufsize:v 7839998"
     ]
   },
   "nvenc decode=sw quality=driver-default vod 576p25": {
@@ -709,7 +709,7 @@
       "-rc:v vbr",
       "-b:v 1885333",
       "-maxrate:v 1885333",
-      "-bufsize 3770666"
+      "-bufsize:v 3770666"
     ]
   },
   "nvenc decode=sw quality=driver-default live stream 0 1080p30": {
@@ -728,7 +728,7 @@
       "-rc:v:0 vbr",
       "-b:v:0 5200000",
       "-maxrate:v:0 5200000",
-      "-bufsize 10400000"
+      "-bufsize:v:0 10400000"
     ]
   },
   "nvenc decode=sw quality=driver-default live stream 1 720p30": {
@@ -744,7 +744,7 @@
       "-rc:v:1 vbr",
       "-b:v:1 2800000",
       "-maxrate:v:1 2800000",
-      "-bufsize 5600000"
+      "-bufsize:v:1 5600000"
     ]
   },
   "nvenc decode=sw quality=driver-default live stream 2 360p30": {
@@ -760,7 +760,7 @@
       "-rc:v:2 vbr",
       "-b:v:2 780000",
       "-maxrate:v:2 780000",
-      "-bufsize 1560000"
+      "-bufsize:v:2 1560000"
     ]
   },
   "vaapi vendor=0x8086 decode=hw quality=quality vod 1080p30": {
@@ -775,7 +775,7 @@
     "outputOptions": [
       "-quality 1",
       "-b:v 5200000",
-      "-bufsize 10400000"
+      "-bufsize:v 10400000"
     ]
   },
   "vaapi vendor=0x8086 decode=hw quality=quality vod 720p60": {
@@ -790,7 +790,7 @@
     "outputOptions": [
       "-quality 1",
       "-b:v 3919999",
-      "-bufsize 7839998"
+      "-bufsize:v 7839998"
     ]
   },
   "vaapi vendor=0x8086 decode=hw quality=quality vod 576p25": {
@@ -805,7 +805,7 @@
     "outputOptions": [
       "-quality 1",
       "-b:v 1885333",
-      "-bufsize 3770666"
+      "-bufsize:v 3770666"
     ]
   },
   "vaapi vendor=0x8086 decode=hw quality=quality live stream 0 1080p30": {
@@ -824,7 +824,7 @@
       "-level:v:0 3.1",
       "-g:v:0 60",
       "-b:v:0 5200000",
-      "-bufsize 10400000"
+      "-bufsize:v:0 10400000"
     ]
   },
   "vaapi vendor=0x8086 decode=hw quality=quality live stream 1 720p30": {
@@ -839,7 +839,7 @@
       "-level:v:1 3.1",
       "-g:v:1 60",
       "-b:v:1 2800000",
-      "-bufsize 5600000"
+      "-bufsize:v:1 5600000"
     ]
   },
   "vaapi vendor=0x8086 decode=hw quality=quality live stream 2 360p30": {
@@ -854,7 +854,7 @@
       "-level:v:2 3.1",
       "-g:v:2 60",
       "-b:v:2 780000",
-      "-bufsize 1560000"
+      "-bufsize:v:2 1560000"
     ]
   },
   "nvenc decode=hw quality=quality vod 1080p30": {
@@ -873,7 +873,7 @@
       "-rc:v vbr",
       "-b:v 5200000",
       "-maxrate:v 5200000",
-      "-bufsize 10400000"
+      "-bufsize:v 10400000"
     ]
   },
   "nvenc decode=hw quality=quality vod 720p60": {
@@ -892,7 +892,7 @@
       "-rc:v vbr",
       "-b:v 3919999",
       "-maxrate:v 3919999",
-      "-bufsize 7839998"
+      "-bufsize:v 7839998"
     ]
   },
   "nvenc decode=hw quality=quality vod 576p25": {
@@ -911,7 +911,7 @@
       "-rc:v vbr",
       "-b:v 1885333",
       "-maxrate:v 1885333",
-      "-bufsize 3770666"
+      "-bufsize:v 3770666"
     ]
   },
   "nvenc decode=hw quality=quality live stream 0 1080p30": {
@@ -932,7 +932,7 @@
       "-rc:v:0 vbr",
       "-b:v:0 5200000",
       "-maxrate:v:0 5200000",
-      "-bufsize 10400000"
+      "-bufsize:v:0 10400000"
     ]
   },
   "nvenc decode=hw quality=quality live stream 1 720p30": {
@@ -949,7 +949,7 @@
       "-rc:v:1 vbr",
       "-b:v:1 2800000",
       "-maxrate:v:1 2800000",
-      "-bufsize 5600000"
+      "-bufsize:v:1 5600000"
     ]
   },
   "nvenc decode=hw quality=quality live stream 2 360p30": {
@@ -966,7 +966,7 @@
       "-rc:v:2 vbr",
       "-b:v:2 780000",
       "-maxrate:v:2 780000",
-      "-bufsize 1560000"
+      "-bufsize:v:2 1560000"
     ]
   },
   "vaapi vendor=0x8086 decode=hw quality=balanced vod 1080p30": {
@@ -981,7 +981,7 @@
     "outputOptions": [
       "-quality 4",
       "-b:v 5200000",
-      "-bufsize 10400000"
+      "-bufsize:v 10400000"
     ]
   },
   "vaapi vendor=0x8086 decode=hw quality=balanced vod 720p60": {
@@ -996,7 +996,7 @@
     "outputOptions": [
       "-quality 4",
       "-b:v 3919999",
-      "-bufsize 7839998"
+      "-bufsize:v 7839998"
     ]
   },
   "vaapi vendor=0x8086 decode=hw quality=balanced vod 576p25": {
@@ -1011,7 +1011,7 @@
     "outputOptions": [
       "-quality 4",
       "-b:v 1885333",
-      "-bufsize 3770666"
+      "-bufsize:v 3770666"
     ]
   },
   "vaapi vendor=0x8086 decode=hw quality=balanced live stream 0 1080p30": {
@@ -1030,7 +1030,7 @@
       "-level:v:0 3.1",
       "-g:v:0 60",
       "-b:v:0 5200000",
-      "-bufsize 10400000"
+      "-bufsize:v:0 10400000"
     ]
   },
   "vaapi vendor=0x8086 decode=hw quality=balanced live stream 1 720p30": {
@@ -1045,7 +1045,7 @@
       "-level:v:1 3.1",
       "-g:v:1 60",
       "-b:v:1 2800000",
-      "-bufsize 5600000"
+      "-bufsize:v:1 5600000"
     ]
   },
   "vaapi vendor=0x8086 decode=hw quality=balanced live stream 2 360p30": {
@@ -1060,7 +1060,7 @@
       "-level:v:2 3.1",
       "-g:v:2 60",
       "-b:v:2 780000",
-      "-bufsize 1560000"
+      "-bufsize:v:2 1560000"
     ]
   },
   "nvenc decode=hw quality=balanced vod 1080p30": {
@@ -1079,7 +1079,7 @@
       "-rc:v vbr",
       "-b:v 5200000",
       "-maxrate:v 5200000",
-      "-bufsize 10400000"
+      "-bufsize:v 10400000"
     ]
   },
   "nvenc decode=hw quality=balanced vod 720p60": {
@@ -1098,7 +1098,7 @@
       "-rc:v vbr",
       "-b:v 3919999",
       "-maxrate:v 3919999",
-      "-bufsize 7839998"
+      "-bufsize:v 7839998"
     ]
   },
   "nvenc decode=hw quality=balanced vod 576p25": {
@@ -1117,7 +1117,7 @@
       "-rc:v vbr",
       "-b:v 1885333",
       "-maxrate:v 1885333",
-      "-bufsize 3770666"
+      "-bufsize:v 3770666"
     ]
   },
   "nvenc decode=hw quality=balanced live stream 0 1080p30": {
@@ -1138,7 +1138,7 @@
       "-rc:v:0 vbr",
       "-b:v:0 5200000",
       "-maxrate:v:0 5200000",
-      "-bufsize 10400000"
+      "-bufsize:v:0 10400000"
     ]
   },
   "nvenc decode=hw quality=balanced live stream 1 720p30": {
@@ -1155,7 +1155,7 @@
       "-rc:v:1 vbr",
       "-b:v:1 2800000",
       "-maxrate:v:1 2800000",
-      "-bufsize 5600000"
+      "-bufsize:v:1 5600000"
     ]
   },
   "nvenc decode=hw quality=balanced live stream 2 360p30": {
@@ -1172,7 +1172,7 @@
       "-rc:v:2 vbr",
       "-b:v:2 780000",
       "-maxrate:v:2 780000",
-      "-bufsize 1560000"
+      "-bufsize:v:2 1560000"
     ]
   },
   "vaapi vendor=0x8086 decode=hw quality=speed vod 1080p30": {
@@ -1187,7 +1187,7 @@
     "outputOptions": [
       "-quality 7",
       "-b:v 5200000",
-      "-bufsize 10400000"
+      "-bufsize:v 10400000"
     ]
   },
   "vaapi vendor=0x8086 decode=hw quality=speed vod 720p60": {
@@ -1202,7 +1202,7 @@
     "outputOptions": [
       "-quality 7",
       "-b:v 3919999",
-      "-bufsize 7839998"
+      "-bufsize:v 7839998"
     ]
   },
   "vaapi vendor=0x8086 decode=hw quality=speed vod 576p25": {
@@ -1217,7 +1217,7 @@
     "outputOptions": [
       "-quality 7",
       "-b:v 1885333",
-      "-bufsize 3770666"
+      "-bufsize:v 3770666"
     ]
   },
   "vaapi vendor=0x8086 decode=hw quality=speed live stream 0 1080p30": {
@@ -1236,7 +1236,7 @@
       "-level:v:0 3.1",
       "-g:v:0 60",
       "-b:v:0 5200000",
-      "-bufsize 10400000"
+      "-bufsize:v:0 10400000"
     ]
   },
   "vaapi vendor=0x8086 decode=hw quality=speed live stream 1 720p30": {
@@ -1251,7 +1251,7 @@
       "-level:v:1 3.1",
       "-g:v:1 60",
       "-b:v:1 2800000",
-      "-bufsize 5600000"
+      "-bufsize:v:1 5600000"
     ]
   },
   "vaapi vendor=0x8086 decode=hw quality=speed live stream 2 360p30": {
@@ -1266,7 +1266,7 @@
       "-level:v:2 3.1",
       "-g:v:2 60",
       "-b:v:2 780000",
-      "-bufsize 1560000"
+      "-bufsize:v:2 1560000"
     ]
   },
   "nvenc decode=hw quality=speed vod 1080p30": {
@@ -1285,7 +1285,7 @@
       "-rc:v vbr",
       "-b:v 5200000",
       "-maxrate:v 5200000",
-      "-bufsize 10400000"
+      "-bufsize:v 10400000"
     ]
   },
   "nvenc decode=hw quality=speed vod 720p60": {
@@ -1304,7 +1304,7 @@
       "-rc:v vbr",
       "-b:v 3919999",
       "-maxrate:v 3919999",
-      "-bufsize 7839998"
+      "-bufsize:v 7839998"
     ]
   },
   "nvenc decode=hw quality=speed vod 576p25": {
@@ -1323,7 +1323,7 @@
       "-rc:v vbr",
       "-b:v 1885333",
       "-maxrate:v 1885333",
-      "-bufsize 3770666"
+      "-bufsize:v 3770666"
     ]
   },
   "nvenc decode=hw quality=speed live stream 0 1080p30": {
@@ -1344,7 +1344,7 @@
       "-rc:v:0 vbr",
       "-b:v:0 5200000",
       "-maxrate:v:0 5200000",
-      "-bufsize 10400000"
+      "-bufsize:v:0 10400000"
     ]
   },
   "nvenc decode=hw quality=speed live stream 1 720p30": {
@@ -1361,7 +1361,7 @@
       "-rc:v:1 vbr",
       "-b:v:1 2800000",
       "-maxrate:v:1 2800000",
-      "-bufsize 5600000"
+      "-bufsize:v:1 5600000"
     ]
   },
   "nvenc decode=hw quality=speed live stream 2 360p30": {
@@ -1378,7 +1378,7 @@
       "-rc:v:2 vbr",
       "-b:v:2 780000",
       "-maxrate:v:2 780000",
-      "-bufsize 1560000"
+      "-bufsize:v:2 1560000"
     ]
   },
   "vaapi vendor=0x8086 decode=hw quality=driver-default vod 1080p30": {
@@ -1392,7 +1392,7 @@
     ],
     "outputOptions": [
       "-b:v 5200000",
-      "-bufsize 10400000"
+      "-bufsize:v 10400000"
     ]
   },
   "vaapi vendor=0x8086 decode=hw quality=driver-default vod 720p60": {
@@ -1406,7 +1406,7 @@
     ],
     "outputOptions": [
       "-b:v 3919999",
-      "-bufsize 7839998"
+      "-bufsize:v 7839998"
     ]
   },
   "vaapi vendor=0x8086 decode=hw quality=driver-default vod 576p25": {
@@ -1420,7 +1420,7 @@
     ],
     "outputOptions": [
       "-b:v 1885333",
-      "-bufsize 3770666"
+      "-bufsize:v 3770666"
     ]
   },
   "vaapi vendor=0x8086 decode=hw quality=driver-default live stream 0 1080p30": {
@@ -1438,7 +1438,7 @@
       "-level:v:0 3.1",
       "-g:v:0 60",
       "-b:v:0 5200000",
-      "-bufsize 10400000"
+      "-bufsize:v:0 10400000"
     ]
   },
   "vaapi vendor=0x8086 decode=hw quality=driver-default live stream 1 720p30": {
@@ -1452,7 +1452,7 @@
       "-level:v:1 3.1",
       "-g:v:1 60",
       "-b:v:1 2800000",
-      "-bufsize 5600000"
+      "-bufsize:v:1 5600000"
     ]
   },
   "vaapi vendor=0x8086 decode=hw quality=driver-default live stream 2 360p30": {
@@ -1466,7 +1466,7 @@
       "-level:v:2 3.1",
       "-g:v:2 60",
       "-b:v:2 780000",
-      "-bufsize 1560000"
+      "-bufsize:v:2 1560000"
     ]
   },
   "nvenc decode=hw quality=driver-default vod 1080p30": {
@@ -1484,7 +1484,7 @@
       "-rc:v vbr",
       "-b:v 5200000",
       "-maxrate:v 5200000",
-      "-bufsize 10400000"
+      "-bufsize:v 10400000"
     ]
   },
   "nvenc decode=hw quality=driver-default vod 720p60": {
@@ -1502,7 +1502,7 @@
       "-rc:v vbr",
       "-b:v 3919999",
       "-maxrate:v 3919999",
-      "-bufsize 7839998"
+      "-bufsize:v 7839998"
     ]
   },
   "nvenc decode=hw quality=driver-default vod 576p25": {
@@ -1520,7 +1520,7 @@
       "-rc:v vbr",
       "-b:v 1885333",
       "-maxrate:v 1885333",
-      "-bufsize 3770666"
+      "-bufsize:v 3770666"
     ]
   },
   "nvenc decode=hw quality=driver-default live stream 0 1080p30": {
@@ -1540,7 +1540,7 @@
       "-rc:v:0 vbr",
       "-b:v:0 5200000",
       "-maxrate:v:0 5200000",
-      "-bufsize 10400000"
+      "-bufsize:v:0 10400000"
     ]
   },
   "nvenc decode=hw quality=driver-default live stream 1 720p30": {
@@ -1556,7 +1556,7 @@
       "-rc:v:1 vbr",
       "-b:v:1 2800000",
       "-maxrate:v:1 2800000",
-      "-bufsize 5600000"
+      "-bufsize:v:1 5600000"
     ]
   },
   "nvenc decode=hw quality=driver-default live stream 2 360p30": {
@@ -1572,7 +1572,7 @@
       "-rc:v:2 vbr",
       "-b:v:2 780000",
       "-maxrate:v:2 780000",
-      "-bufsize 1560000"
+      "-bufsize:v:2 1560000"
     ]
   },
   "vaapi vendor=0x1002 decode=sw quality=quality vod 1080p30": {
@@ -1585,7 +1585,7 @@
     "outputOptions": [
       "-quality 31",
       "-b:v 5200000",
-      "-bufsize 10400000"
+      "-bufsize:v 10400000"
     ]
   },
   "vaapi vendor=0x1002 decode=sw quality=quality vod 720p60": {
@@ -1598,7 +1598,7 @@
     "outputOptions": [
       "-quality 31",
       "-b:v 3919999",
-      "-bufsize 7839998"
+      "-bufsize:v 7839998"
     ]
   },
   "vaapi vendor=0x1002 decode=sw quality=quality vod 576p25": {
@@ -1611,7 +1611,7 @@
     "outputOptions": [
       "-quality 31",
       "-b:v 1885333",
-      "-bufsize 3770666"
+      "-bufsize:v 3770666"
     ]
   },
   "vaapi vendor=0x1002 decode=sw quality=quality live stream 0 1080p30": {
@@ -1628,7 +1628,7 @@
       "-level:v:0 3.1",
       "-g:v:0 60",
       "-b:v:0 5200000",
-      "-bufsize 10400000"
+      "-bufsize:v:0 10400000"
     ]
   },
   "vaapi vendor=0x1002 decode=sw quality=quality live stream 1 720p30": {
@@ -1643,7 +1643,7 @@
       "-level:v:1 3.1",
       "-g:v:1 60",
       "-b:v:1 2800000",
-      "-bufsize 5600000"
+      "-bufsize:v:1 5600000"
     ]
   },
   "vaapi vendor=0x1002 decode=sw quality=quality live stream 2 360p30": {
@@ -1658,7 +1658,7 @@
       "-level:v:2 3.1",
       "-g:v:2 60",
       "-b:v:2 780000",
-      "-bufsize 1560000"
+      "-bufsize:v:2 1560000"
     ]
   },
   "vaapi vendor=0x1002 decode=sw quality=balanced vod 1080p30": {
@@ -1671,7 +1671,7 @@
     "outputOptions": [
       "-quality 1",
       "-b:v 5200000",
-      "-bufsize 10400000"
+      "-bufsize:v 10400000"
     ]
   },
   "vaapi vendor=0x1002 decode=sw quality=balanced vod 720p60": {
@@ -1684,7 +1684,7 @@
     "outputOptions": [
       "-quality 1",
       "-b:v 3919999",
-      "-bufsize 7839998"
+      "-bufsize:v 7839998"
     ]
   },
   "vaapi vendor=0x1002 decode=sw quality=balanced vod 576p25": {
@@ -1697,7 +1697,7 @@
     "outputOptions": [
       "-quality 1",
       "-b:v 1885333",
-      "-bufsize 3770666"
+      "-bufsize:v 3770666"
     ]
   },
   "vaapi vendor=0x1002 decode=sw quality=balanced live stream 0 1080p30": {
@@ -1714,7 +1714,7 @@
       "-level:v:0 3.1",
       "-g:v:0 60",
       "-b:v:0 5200000",
-      "-bufsize 10400000"
+      "-bufsize:v:0 10400000"
     ]
   },
   "vaapi vendor=0x1002 decode=sw quality=balanced live stream 1 720p30": {
@@ -1729,7 +1729,7 @@
       "-level:v:1 3.1",
       "-g:v:1 60",
       "-b:v:1 2800000",
-      "-bufsize 5600000"
+      "-bufsize:v:1 5600000"
     ]
   },
   "vaapi vendor=0x1002 decode=sw quality=balanced live stream 2 360p30": {
@@ -1744,7 +1744,7 @@
       "-level:v:2 3.1",
       "-g:v:2 60",
       "-b:v:2 780000",
-      "-bufsize 1560000"
+      "-bufsize:v:2 1560000"
     ]
   },
   "vaapi vendor=0x1002 decode=sw quality=speed vod 1080p30": {
@@ -1757,7 +1757,7 @@
     "outputOptions": [
       "-quality 0",
       "-b:v 5200000",
-      "-bufsize 10400000"
+      "-bufsize:v 10400000"
     ]
   },
   "vaapi vendor=0x1002 decode=sw quality=speed vod 720p60": {
@@ -1770,7 +1770,7 @@
     "outputOptions": [
       "-quality 0",
       "-b:v 3919999",
-      "-bufsize 7839998"
+      "-bufsize:v 7839998"
     ]
   },
   "vaapi vendor=0x1002 decode=sw quality=speed vod 576p25": {
@@ -1783,7 +1783,7 @@
     "outputOptions": [
       "-quality 0",
       "-b:v 1885333",
-      "-bufsize 3770666"
+      "-bufsize:v 3770666"
     ]
   },
   "vaapi vendor=0x1002 decode=sw quality=speed live stream 0 1080p30": {
@@ -1800,7 +1800,7 @@
       "-level:v:0 3.1",
       "-g:v:0 60",
       "-b:v:0 5200000",
-      "-bufsize 10400000"
+      "-bufsize:v:0 10400000"
     ]
   },
   "vaapi vendor=0x1002 decode=sw quality=speed live stream 1 720p30": {
@@ -1815,7 +1815,7 @@
       "-level:v:1 3.1",
       "-g:v:1 60",
       "-b:v:1 2800000",
-      "-bufsize 5600000"
+      "-bufsize:v:1 5600000"
     ]
   },
   "vaapi vendor=0x1002 decode=sw quality=speed live stream 2 360p30": {
@@ -1830,7 +1830,7 @@
       "-level:v:2 3.1",
       "-g:v:2 60",
       "-b:v:2 780000",
-      "-bufsize 1560000"
+      "-bufsize:v:2 1560000"
     ]
   },
   "vaapi vendor=0x1002 decode=sw quality=driver-default vod 1080p30": {
@@ -1842,7 +1842,7 @@
     ],
     "outputOptions": [
       "-b:v 5200000",
-      "-bufsize 10400000"
+      "-bufsize:v 10400000"
     ]
   },
   "vaapi vendor=0x1002 decode=sw quality=driver-default vod 720p60": {
@@ -1854,7 +1854,7 @@
     ],
     "outputOptions": [
       "-b:v 3919999",
-      "-bufsize 7839998"
+      "-bufsize:v 7839998"
     ]
   },
   "vaapi vendor=0x1002 decode=sw quality=driver-default vod 576p25": {
@@ -1866,7 +1866,7 @@
     ],
     "outputOptions": [
       "-b:v 1885333",
-      "-bufsize 3770666"
+      "-bufsize:v 3770666"
     ]
   },
   "vaapi vendor=0x1002 decode=sw quality=driver-default live stream 0 1080p30": {
@@ -1882,7 +1882,7 @@
       "-level:v:0 3.1",
       "-g:v:0 60",
       "-b:v:0 5200000",
-      "-bufsize 10400000"
+      "-bufsize:v:0 10400000"
     ]
   },
   "vaapi vendor=0x1002 decode=sw quality=driver-default live stream 1 720p30": {
@@ -1896,7 +1896,7 @@
       "-level:v:1 3.1",
       "-g:v:1 60",
       "-b:v:1 2800000",
-      "-bufsize 5600000"
+      "-bufsize:v:1 5600000"
     ]
   },
   "vaapi vendor=0x1002 decode=sw quality=driver-default live stream 2 360p30": {
@@ -1910,7 +1910,7 @@
       "-level:v:2 3.1",
       "-g:v:2 60",
       "-b:v:2 780000",
-      "-bufsize 1560000"
+      "-bufsize:v:2 1560000"
     ]
   },
   "vaapi vendor=0x1002 decode=hw quality=quality vod 1080p30": {
@@ -1925,7 +1925,7 @@
     "outputOptions": [
       "-quality 31",
       "-b:v 5200000",
-      "-bufsize 10400000"
+      "-bufsize:v 10400000"
     ]
   },
   "vaapi vendor=0x1002 decode=hw quality=quality vod 720p60": {
@@ -1940,7 +1940,7 @@
     "outputOptions": [
       "-quality 31",
       "-b:v 3919999",
-      "-bufsize 7839998"
+      "-bufsize:v 7839998"
     ]
   },
   "vaapi vendor=0x1002 decode=hw quality=quality vod 576p25": {
@@ -1955,7 +1955,7 @@
     "outputOptions": [
       "-quality 31",
       "-b:v 1885333",
-      "-bufsize 3770666"
+      "-bufsize:v 3770666"
     ]
   },
   "vaapi vendor=0x1002 decode=hw quality=quality live stream 0 1080p30": {
@@ -1974,7 +1974,7 @@
       "-level:v:0 3.1",
       "-g:v:0 60",
       "-b:v:0 5200000",
-      "-bufsize 10400000"
+      "-bufsize:v:0 10400000"
     ]
   },
   "vaapi vendor=0x1002 decode=hw quality=quality live stream 1 720p30": {
@@ -1989,7 +1989,7 @@
       "-level:v:1 3.1",
       "-g:v:1 60",
       "-b:v:1 2800000",
-      "-bufsize 5600000"
+      "-bufsize:v:1 5600000"
     ]
   },
   "vaapi vendor=0x1002 decode=hw quality=quality live stream 2 360p30": {
@@ -2004,7 +2004,7 @@
       "-level:v:2 3.1",
       "-g:v:2 60",
       "-b:v:2 780000",
-      "-bufsize 1560000"
+      "-bufsize:v:2 1560000"
     ]
   },
   "vaapi vendor=0x1002 decode=hw quality=balanced vod 1080p30": {
@@ -2019,7 +2019,7 @@
     "outputOptions": [
       "-quality 1",
       "-b:v 5200000",
-      "-bufsize 10400000"
+      "-bufsize:v 10400000"
     ]
   },
   "vaapi vendor=0x1002 decode=hw quality=balanced vod 720p60": {
@@ -2034,7 +2034,7 @@
     "outputOptions": [
       "-quality 1",
       "-b:v 3919999",
-      "-bufsize 7839998"
+      "-bufsize:v 7839998"
     ]
   },
   "vaapi vendor=0x1002 decode=hw quality=balanced vod 576p25": {
@@ -2049,7 +2049,7 @@
     "outputOptions": [
       "-quality 1",
       "-b:v 1885333",
-      "-bufsize 3770666"
+      "-bufsize:v 3770666"
     ]
   },
   "vaapi vendor=0x1002 decode=hw quality=balanced live stream 0 1080p30": {
@@ -2068,7 +2068,7 @@
       "-level:v:0 3.1",
       "-g:v:0 60",
       "-b:v:0 5200000",
-      "-bufsize 10400000"
+      "-bufsize:v:0 10400000"
     ]
   },
   "vaapi vendor=0x1002 decode=hw quality=balanced live stream 1 720p30": {
@@ -2083,7 +2083,7 @@
       "-level:v:1 3.1",
       "-g:v:1 60",
       "-b:v:1 2800000",
-      "-bufsize 5600000"
+      "-bufsize:v:1 5600000"
     ]
   },
   "vaapi vendor=0x1002 decode=hw quality=balanced live stream 2 360p30": {
@@ -2098,7 +2098,7 @@
       "-level:v:2 3.1",
       "-g:v:2 60",
       "-b:v:2 780000",
-      "-bufsize 1560000"
+      "-bufsize:v:2 1560000"
     ]
   },
   "vaapi vendor=0x1002 decode=hw quality=speed vod 1080p30": {
@@ -2113,7 +2113,7 @@
     "outputOptions": [
       "-quality 0",
       "-b:v 5200000",
-      "-bufsize 10400000"
+      "-bufsize:v 10400000"
     ]
   },
   "vaapi vendor=0x1002 decode=hw quality=speed vod 720p60": {
@@ -2128,7 +2128,7 @@
     "outputOptions": [
       "-quality 0",
       "-b:v 3919999",
-      "-bufsize 7839998"
+      "-bufsize:v 7839998"
     ]
   },
   "vaapi vendor=0x1002 decode=hw quality=speed vod 576p25": {
@@ -2143,7 +2143,7 @@
     "outputOptions": [
       "-quality 0",
       "-b:v 1885333",
-      "-bufsize 3770666"
+      "-bufsize:v 3770666"
     ]
   },
   "vaapi vendor=0x1002 decode=hw quality=speed live stream 0 1080p30": {
@@ -2162,7 +2162,7 @@
       "-level:v:0 3.1",
       "-g:v:0 60",
       "-b:v:0 5200000",
-      "-bufsize 10400000"
+      "-bufsize:v:0 10400000"
     ]
   },
   "vaapi vendor=0x1002 decode=hw quality=speed live stream 1 720p30": {
@@ -2177,7 +2177,7 @@
       "-level:v:1 3.1",
       "-g:v:1 60",
       "-b:v:1 2800000",
-      "-bufsize 5600000"
+      "-bufsize:v:1 5600000"
     ]
   },
   "vaapi vendor=0x1002 decode=hw quality=speed live stream 2 360p30": {
@@ -2192,7 +2192,7 @@
       "-level:v:2 3.1",
       "-g:v:2 60",
       "-b:v:2 780000",
-      "-bufsize 1560000"
+      "-bufsize:v:2 1560000"
     ]
   },
   "vaapi vendor=0x1002 decode=hw quality=driver-default vod 1080p30": {
@@ -2206,7 +2206,7 @@
     ],
     "outputOptions": [
       "-b:v 5200000",
-      "-bufsize 10400000"
+      "-bufsize:v 10400000"
     ]
   },
   "vaapi vendor=0x1002 decode=hw quality=driver-default vod 720p60": {
@@ -2220,7 +2220,7 @@
     ],
     "outputOptions": [
       "-b:v 3919999",
-      "-bufsize 7839998"
+      "-bufsize:v 7839998"
     ]
   },
   "vaapi vendor=0x1002 decode=hw quality=driver-default vod 576p25": {
@@ -2234,7 +2234,7 @@
     ],
     "outputOptions": [
       "-b:v 1885333",
-      "-bufsize 3770666"
+      "-bufsize:v 3770666"
     ]
   },
   "vaapi vendor=0x1002 decode=hw quality=driver-default live stream 0 1080p30": {
@@ -2252,7 +2252,7 @@
       "-level:v:0 3.1",
       "-g:v:0 60",
       "-b:v:0 5200000",
-      "-bufsize 10400000"
+      "-bufsize:v:0 10400000"
     ]
   },
   "vaapi vendor=0x1002 decode=hw quality=driver-default live stream 1 720p30": {
@@ -2266,7 +2266,7 @@
       "-level:v:1 3.1",
       "-g:v:1 60",
       "-b:v:1 2800000",
-      "-bufsize 5600000"
+      "-bufsize:v:1 5600000"
     ]
   },
   "vaapi vendor=0x1002 decode=hw quality=driver-default live stream 2 360p30": {
@@ -2280,7 +2280,7 @@
       "-level:v:2 3.1",
       "-g:v:2 60",
       "-b:v:2 780000",
-      "-bufsize 1560000"
+      "-bufsize:v:2 1560000"
     ]
   },
   "vaapi vendor=unknown decode=sw quality=quality vod 1080p30": {
@@ -2292,7 +2292,7 @@
     ],
     "outputOptions": [
       "-b:v 5200000",
-      "-bufsize 10400000"
+      "-bufsize:v 10400000"
     ]
   },
   "vaapi vendor=unknown decode=sw quality=quality vod 720p60": {
@@ -2304,7 +2304,7 @@
     ],
     "outputOptions": [
       "-b:v 3919999",
-      "-bufsize 7839998"
+      "-bufsize:v 7839998"
     ]
   },
   "vaapi vendor=unknown decode=sw quality=quality vod 576p25": {
@@ -2316,7 +2316,7 @@
     ],
     "outputOptions": [
       "-b:v 1885333",
-      "-bufsize 3770666"
+      "-bufsize:v 3770666"
     ]
   },
   "vaapi vendor=unknown decode=sw quality=quality live stream 0 1080p30": {
@@ -2332,7 +2332,7 @@
       "-level:v:0 3.1",
       "-g:v:0 60",
       "-b:v:0 5200000",
-      "-bufsize 10400000"
+      "-bufsize:v:0 10400000"
     ]
   },
   "vaapi vendor=unknown decode=sw quality=quality live stream 1 720p30": {
@@ -2346,7 +2346,7 @@
       "-level:v:1 3.1",
       "-g:v:1 60",
       "-b:v:1 2800000",
-      "-bufsize 5600000"
+      "-bufsize:v:1 5600000"
     ]
   },
   "vaapi vendor=unknown decode=sw quality=quality live stream 2 360p30": {
@@ -2360,7 +2360,7 @@
       "-level:v:2 3.1",
       "-g:v:2 60",
       "-b:v:2 780000",
-      "-bufsize 1560000"
+      "-bufsize:v:2 1560000"
     ]
   },
   "vaapi vendor=unknown decode=sw quality=balanced vod 1080p30": {
@@ -2372,7 +2372,7 @@
     ],
     "outputOptions": [
       "-b:v 5200000",
-      "-bufsize 10400000"
+      "-bufsize:v 10400000"
     ]
   },
   "vaapi vendor=unknown decode=sw quality=balanced vod 720p60": {
@@ -2384,7 +2384,7 @@
     ],
     "outputOptions": [
       "-b:v 3919999",
-      "-bufsize 7839998"
+      "-bufsize:v 7839998"
     ]
   },
   "vaapi vendor=unknown decode=sw quality=balanced vod 576p25": {
@@ -2396,7 +2396,7 @@
     ],
     "outputOptions": [
       "-b:v 1885333",
-      "-bufsize 3770666"
+      "-bufsize:v 3770666"
     ]
   },
   "vaapi vendor=unknown decode=sw quality=balanced live stream 0 1080p30": {
@@ -2412,7 +2412,7 @@
       "-level:v:0 3.1",
       "-g:v:0 60",
       "-b:v:0 5200000",
-      "-bufsize 10400000"
+      "-bufsize:v:0 10400000"
     ]
   },
   "vaapi vendor=unknown decode=sw quality=balanced live stream 1 720p30": {
@@ -2426,7 +2426,7 @@
       "-level:v:1 3.1",
       "-g:v:1 60",
       "-b:v:1 2800000",
-      "-bufsize 5600000"
+      "-bufsize:v:1 5600000"
     ]
   },
   "vaapi vendor=unknown decode=sw quality=balanced live stream 2 360p30": {
@@ -2440,7 +2440,7 @@
       "-level:v:2 3.1",
       "-g:v:2 60",
       "-b:v:2 780000",
-      "-bufsize 1560000"
+      "-bufsize:v:2 1560000"
     ]
   },
   "vaapi vendor=unknown decode=sw quality=speed vod 1080p30": {
@@ -2452,7 +2452,7 @@
     ],
     "outputOptions": [
       "-b:v 5200000",
-      "-bufsize 10400000"
+      "-bufsize:v 10400000"
     ]
   },
   "vaapi vendor=unknown decode=sw quality=speed vod 720p60": {
@@ -2464,7 +2464,7 @@
     ],
     "outputOptions": [
       "-b:v 3919999",
-      "-bufsize 7839998"
+      "-bufsize:v 7839998"
     ]
   },
   "vaapi vendor=unknown decode=sw quality=speed vod 576p25": {
@@ -2476,7 +2476,7 @@
     ],
     "outputOptions": [
       "-b:v 1885333",
-      "-bufsize 3770666"
+      "-bufsize:v 3770666"
     ]
   },
   "vaapi vendor=unknown decode=sw quality=speed live stream 0 1080p30": {
@@ -2492,7 +2492,7 @@
       "-level:v:0 3.1",
       "-g:v:0 60",
       "-b:v:0 5200000",
-      "-bufsize 10400000"
+      "-bufsize:v:0 10400000"
     ]
   },
   "vaapi vendor=unknown decode=sw quality=speed live stream 1 720p30": {
@@ -2506,7 +2506,7 @@
       "-level:v:1 3.1",
       "-g:v:1 60",
       "-b:v:1 2800000",
-      "-bufsize 5600000"
+      "-bufsize:v:1 5600000"
     ]
   },
   "vaapi vendor=unknown decode=sw quality=speed live stream 2 360p30": {
@@ -2520,7 +2520,7 @@
       "-level:v:2 3.1",
       "-g:v:2 60",
       "-b:v:2 780000",
-      "-bufsize 1560000"
+      "-bufsize:v:2 1560000"
     ]
   },
   "vaapi vendor=unknown decode=sw quality=driver-default vod 1080p30": {
@@ -2532,7 +2532,7 @@
     ],
     "outputOptions": [
       "-b:v 5200000",
-      "-bufsize 10400000"
+      "-bufsize:v 10400000"
     ]
   },
   "vaapi vendor=unknown decode=sw quality=driver-default vod 720p60": {
@@ -2544,7 +2544,7 @@
     ],
     "outputOptions": [
       "-b:v 3919999",
-      "-bufsize 7839998"
+      "-bufsize:v 7839998"
     ]
   },
   "vaapi vendor=unknown decode=sw quality=driver-default vod 576p25": {
@@ -2556,7 +2556,7 @@
     ],
     "outputOptions": [
       "-b:v 1885333",
-      "-bufsize 3770666"
+      "-bufsize:v 3770666"
     ]
   },
   "vaapi vendor=unknown decode=sw quality=driver-default live stream 0 1080p30": {
@@ -2572,7 +2572,7 @@
       "-level:v:0 3.1",
       "-g:v:0 60",
       "-b:v:0 5200000",
-      "-bufsize 10400000"
+      "-bufsize:v:0 10400000"
     ]
   },
   "vaapi vendor=unknown decode=sw quality=driver-default live stream 1 720p30": {
@@ -2586,7 +2586,7 @@
       "-level:v:1 3.1",
       "-g:v:1 60",
       "-b:v:1 2800000",
-      "-bufsize 5600000"
+      "-bufsize:v:1 5600000"
     ]
   },
   "vaapi vendor=unknown decode=sw quality=driver-default live stream 2 360p30": {
@@ -2600,7 +2600,7 @@
       "-level:v:2 3.1",
       "-g:v:2 60",
       "-b:v:2 780000",
-      "-bufsize 1560000"
+      "-bufsize:v:2 1560000"
     ]
   },
   "vaapi vendor=unknown decode=hw quality=quality vod 1080p30": {
@@ -2614,7 +2614,7 @@
     ],
     "outputOptions": [
       "-b:v 5200000",
-      "-bufsize 10400000"
+      "-bufsize:v 10400000"
     ]
   },
   "vaapi vendor=unknown decode=hw quality=quality vod 720p60": {
@@ -2628,7 +2628,7 @@
     ],
     "outputOptions": [
       "-b:v 3919999",
-      "-bufsize 7839998"
+      "-bufsize:v 7839998"
     ]
   },
   "vaapi vendor=unknown decode=hw quality=quality vod 576p25": {
@@ -2642,7 +2642,7 @@
     ],
     "outputOptions": [
       "-b:v 1885333",
-      "-bufsize 3770666"
+      "-bufsize:v 3770666"
     ]
   },
   "vaapi vendor=unknown decode=hw quality=quality live stream 0 1080p30": {
@@ -2660,7 +2660,7 @@
       "-level:v:0 3.1",
       "-g:v:0 60",
       "-b:v:0 5200000",
-      "-bufsize 10400000"
+      "-bufsize:v:0 10400000"
     ]
   },
   "vaapi vendor=unknown decode=hw quality=quality live stream 1 720p30": {
@@ -2674,7 +2674,7 @@
       "-level:v:1 3.1",
       "-g:v:1 60",
       "-b:v:1 2800000",
-      "-bufsize 5600000"
+      "-bufsize:v:1 5600000"
     ]
   },
   "vaapi vendor=unknown decode=hw quality=quality live stream 2 360p30": {
@@ -2688,7 +2688,7 @@
       "-level:v:2 3.1",
       "-g:v:2 60",
       "-b:v:2 780000",
-      "-bufsize 1560000"
+      "-bufsize:v:2 1560000"
     ]
   },
   "vaapi vendor=unknown decode=hw quality=balanced vod 1080p30": {
@@ -2702,7 +2702,7 @@
     ],
     "outputOptions": [
       "-b:v 5200000",
-      "-bufsize 10400000"
+      "-bufsize:v 10400000"
     ]
   },
   "vaapi vendor=unknown decode=hw quality=balanced vod 720p60": {
@@ -2716,7 +2716,7 @@
     ],
     "outputOptions": [
       "-b:v 3919999",
-      "-bufsize 7839998"
+      "-bufsize:v 7839998"
     ]
   },
   "vaapi vendor=unknown decode=hw quality=balanced vod 576p25": {
@@ -2730,7 +2730,7 @@
     ],
     "outputOptions": [
       "-b:v 1885333",
-      "-bufsize 3770666"
+      "-bufsize:v 3770666"
     ]
   },
   "vaapi vendor=unknown decode=hw quality=balanced live stream 0 1080p30": {
@@ -2748,7 +2748,7 @@
       "-level:v:0 3.1",
       "-g:v:0 60",
       "-b:v:0 5200000",
-      "-bufsize 10400000"
+      "-bufsize:v:0 10400000"
     ]
   },
   "vaapi vendor=unknown decode=hw quality=balanced live stream 1 720p30": {
@@ -2762,7 +2762,7 @@
       "-level:v:1 3.1",
       "-g:v:1 60",
       "-b:v:1 2800000",
-      "-bufsize 5600000"
+      "-bufsize:v:1 5600000"
     ]
   },
   "vaapi vendor=unknown decode=hw quality=balanced live stream 2 360p30": {
@@ -2776,7 +2776,7 @@
       "-level:v:2 3.1",
       "-g:v:2 60",
       "-b:v:2 780000",
-      "-bufsize 1560000"
+      "-bufsize:v:2 1560000"
     ]
   },
   "vaapi vendor=unknown decode=hw quality=speed vod 1080p30": {
@@ -2790,7 +2790,7 @@
     ],
     "outputOptions": [
       "-b:v 5200000",
-      "-bufsize 10400000"
+      "-bufsize:v 10400000"
     ]
   },
   "vaapi vendor=unknown decode=hw quality=speed vod 720p60": {
@@ -2804,7 +2804,7 @@
     ],
     "outputOptions": [
       "-b:v 3919999",
-      "-bufsize 7839998"
+      "-bufsize:v 7839998"
     ]
   },
   "vaapi vendor=unknown decode=hw quality=speed vod 576p25": {
@@ -2818,7 +2818,7 @@
     ],
     "outputOptions": [
       "-b:v 1885333",
-      "-bufsize 3770666"
+      "-bufsize:v 3770666"
     ]
   },
   "vaapi vendor=unknown decode=hw quality=speed live stream 0 1080p30": {
@@ -2836,7 +2836,7 @@
       "-level:v:0 3.1",
       "-g:v:0 60",
       "-b:v:0 5200000",
-      "-bufsize 10400000"
+      "-bufsize:v:0 10400000"
     ]
   },
   "vaapi vendor=unknown decode=hw quality=speed live stream 1 720p30": {
@@ -2850,7 +2850,7 @@
       "-level:v:1 3.1",
       "-g:v:1 60",
       "-b:v:1 2800000",
-      "-bufsize 5600000"
+      "-bufsize:v:1 5600000"
     ]
   },
   "vaapi vendor=unknown decode=hw quality=speed live stream 2 360p30": {
@@ -2864,7 +2864,7 @@
       "-level:v:2 3.1",
       "-g:v:2 60",
       "-b:v:2 780000",
-      "-bufsize 1560000"
+      "-bufsize:v:2 1560000"
     ]
   },
   "vaapi vendor=unknown decode=hw quality=driver-default vod 1080p30": {
@@ -2878,7 +2878,7 @@
     ],
     "outputOptions": [
       "-b:v 5200000",
-      "-bufsize 10400000"
+      "-bufsize:v 10400000"
     ]
   },
   "vaapi vendor=unknown decode=hw quality=driver-default vod 720p60": {
@@ -2892,7 +2892,7 @@
     ],
     "outputOptions": [
       "-b:v 3919999",
-      "-bufsize 7839998"
+      "-bufsize:v 7839998"
     ]
   },
   "vaapi vendor=unknown decode=hw quality=driver-default vod 576p25": {
@@ -2906,7 +2906,7 @@
     ],
     "outputOptions": [
       "-b:v 1885333",
-      "-bufsize 3770666"
+      "-bufsize:v 3770666"
     ]
   },
   "vaapi vendor=unknown decode=hw quality=driver-default live stream 0 1080p30": {
@@ -2924,7 +2924,7 @@
       "-level:v:0 3.1",
       "-g:v:0 60",
       "-b:v:0 5200000",
-      "-bufsize 10400000"
+      "-bufsize:v:0 10400000"
     ]
   },
   "vaapi vendor=unknown decode=hw quality=driver-default live stream 1 720p30": {
@@ -2938,7 +2938,7 @@
       "-level:v:1 3.1",
       "-g:v:1 60",
       "-b:v:1 2800000",
-      "-bufsize 5600000"
+      "-bufsize:v:1 5600000"
     ]
   },
   "vaapi vendor=unknown decode=hw quality=driver-default live stream 2 360p30": {
@@ -2952,7 +2952,7 @@
       "-level:v:2 3.1",
       "-g:v:2 60",
       "-b:v:2 780000",
-      "-bufsize 1560000"
+      "-bufsize:v:2 1560000"
     ]
   }
 }

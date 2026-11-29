@@ -76,7 +76,7 @@ describe('settings compatibility', () => {
         assert.deepEqual((await p.vod('vaapi', { resolution: 240, fps: 30 })), {
             scaleFilter: { name: 'scale_vaapi=format=nv12,scale_vaapi' },
             inputOptions: ['-hwaccel vaapi', '-vaapi_device /dev/dri/renderD128', '-hwaccel_output_format vaapi'],
-            outputOptions: ['-quality 4', '-b:v 500000', '-bufsize 1000000']
+            outputOptions: ['-quality 4', '-b:v 500000', '-bufsize:v 1000000']
         })
         assert.deepEqual((await p.vod('nvenc')).inputOptions, ['-hwaccel cuda', '-hwaccel_device 0', '-hwaccel_output_format cuda'])
     })

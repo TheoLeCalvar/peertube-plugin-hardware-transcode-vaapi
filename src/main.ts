@@ -101,7 +101,7 @@ const vaapi : Backend = {
     },
     outputOptions: (streamSuffix, targetBitrate) => [
         `-b:v${streamSuffix} ${targetBitrate}`,
-        `-bufsize ${targetBitrate * 2}`
+        `-bufsize:v${streamSuffix} ${targetBitrate * 2}`
     ],
     liveOutputOptions: streamSuffix => [
         `-profile:v${streamSuffix} high`,
@@ -144,7 +144,7 @@ const nvenc : Backend = {
         `-rc:v${streamSuffix} vbr`,
         `-b:v${streamSuffix} ${targetBitrate}`,
         `-maxrate:v${streamSuffix} ${targetBitrate}`,
-        `-bufsize ${targetBitrate * 2}`
+        `-bufsize:v${streamSuffix} ${targetBitrate * 2}`
     ],
     // let nvenc pick the level, 3.1 is too low for resolutions above 720p30
     liveOutputOptions: () => []

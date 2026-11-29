@@ -75,7 +75,7 @@ describe('reading settings', () => {
         assert.deepEqual(await p.vod('vaapi', { resolution: 720, fps: 30 }), {
             scaleFilter: { name: 'format=nv12,hwupload,scale_vaapi' },
             inputOptions: ['-vaapi_device /dev/dri/renderD128'],
-            outputOptions: ['-quality 4', '-b:v 2800000', '-bufsize 5600000']
+            outputOptions: ['-quality 4', '-b:v 2800000', '-bufsize:v 5600000']
         })
         assert.deepEqual(p.setSettingCalls, [])
     })
@@ -156,7 +156,7 @@ describe('reading settings', () => {
         assert.deepEqual(await p.vod('vaapi', { resolution: 720, fps: 30 }), {
             scaleFilter: { name: 'scale_vaapi=format=nv12,scale_vaapi' },
             inputOptions: ['-hwaccel vaapi', '-vaapi_device /dev/dri/renderD128', '-hwaccel_output_format vaapi'],
-            outputOptions: ['-quality 1', '-b:v 1000000', '-bufsize 2000000']
+            outputOptions: ['-quality 1', '-b:v 1000000', '-bufsize:v 2000000']
         })
     })
 

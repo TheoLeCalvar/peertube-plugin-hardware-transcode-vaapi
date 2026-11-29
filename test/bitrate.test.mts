@@ -22,7 +22,7 @@ const DEFAULT_BITRATES: Record<number, number> = {
 async function bitrate(p: Awaited<ReturnType<typeof loadPlugin>>, params: Record<string, number>, backend: BackendName = 'vaapi') {
     const options = (await p.vod(backend, params)).outputOptions!
     const value = options.find(o => o.startsWith('-b:v '))!.split(' ')[1]
-    const bufsize = options.find(o => o.startsWith('-bufsize '))!.split(' ')[1]
+    const bufsize = options.find(o => o.startsWith('-bufsize:v '))!.split(' ')[1]
     assert.equal(Number(bufsize), 2 * Number(value), '-bufsize is twice the bitrate')
     if (backend === 'nvenc') {
         assert.equal(options.find(o => o.startsWith('-maxrate:v '))!.split(' ')[1], value, 'nvenc -maxrate is the bitrate')
@@ -67,7 +67,7 @@ describe('target bitrate', () => {
         for (const backend of ['vaapi', 'nvenc'] as const) {
             const live = (await p.live(backend, { resolution: 1080, fps: 60, streamNum: 0 })).outputOptions!
             assert.ok(live.includes('-b:v:0 7280000'), backend)
-            assert.ok(live.includes('-bufsize 14560000'), backend)
+            assert.ok(live.includes('-bufsize:v:0 14560000'), backend)
         }
     })
 })
