@@ -1,0 +1,39 @@
+name: Test
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  # run before publishing, see publish.yml
+  workflow_call:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        # tests are run by node directly (TypeScript type stripping, node >= 22.18)
+        node-version: [22, 24]
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-node@v5
+        with:
+          node-version: ${{ matrix.node-version }}
+
+      # check the generated options against the ffmpeg shipped by the official PeerTube image
+      - name: Use the ffmpeg of the PeerTube image
+        run: |
+          docker pull --quiet chocobozzz/peertube:production
+          printf '#!/bin/sh\nexec docker run --rm --entrypoint ffmpeg chocobozzz/peertube:production "$@"\n' > "$RUNNER_TEMP/ffmpeg"
+          chmod +x "$RUNNER_TEMP/ffmpeg"
+          echo "FFMPEG_PATH=$RUNNER_TEMP/ffmpeg" >> "$GITHUB_ENV"
+          "$RUNNER_TEMP/ffmpeg" -version | head -1
+
+      # also builds dist/ through the prepare script
+      - run: npm ci
+
+      - run: npm test

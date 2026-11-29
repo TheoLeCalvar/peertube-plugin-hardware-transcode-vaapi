@@ -12,7 +12,11 @@ permissions:
   id-token: write # OIDC token for npm trusted publishing and provenance
 
 jobs:
+  test:
+    uses: ./.github/workflows/test.yml
+
   publish:
+    needs: test
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v5
