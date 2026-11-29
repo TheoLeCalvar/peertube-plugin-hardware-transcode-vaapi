@@ -32,7 +32,11 @@
         "clean": "rm -rf dist/*",
         "prepare": "npm run build",
         "build": "npx tsc --build src/tsconfig.json",
-        "watch": "npx tsc --build src/tsconfig.json --watch"
+        "watch": "npx tsc --build src/tsconfig.json --watch",
+        "test": "npm run build && npm run test:types && node --test \"test/**/*.test.mts\"",
+        "test:types": "tsc -p test/tsconfig.json",
+        "test:gpu": "npm run build && node --test test/ffmpeg.test.mts",
+        "test:update-snapshots": "npm run build && UPDATE_SNAPSHOTS=1 node --test test/snapshot.test.mts"
     },
     "devDependencies": {
         "@peertube/peertube-types": "^8.3.1",

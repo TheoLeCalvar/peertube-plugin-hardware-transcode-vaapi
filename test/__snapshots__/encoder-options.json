@@ -1,0 +1,2958 @@
+{
+  "vaapi vendor=0x8086 decode=sw quality=quality vod 1080p30": {
+    "scaleFilter": {
+      "name": "format=nv12,hwupload,scale_vaapi"
+    },
+    "inputOptions": [
+      "-vaapi_device /dev/dri/renderD128"
+    ],
+    "outputOptions": [
+      "-quality 1",
+      "-b:v 5200000",
+      "-bufsize 10400000"
+    ]
+  },
+  "vaapi vendor=0x8086 decode=sw quality=quality vod 720p60": {
+    "scaleFilter": {
+      "name": "format=nv12,hwupload,scale_vaapi"
+    },
+    "inputOptions": [
+      "-vaapi_device /dev/dri/renderD128"
+    ],
+    "outputOptions": [
+      "-quality 1",
+      "-b:v 3919999",
+      "-bufsize 7839998"
+    ]
+  },
+  "vaapi vendor=0x8086 decode=sw quality=quality vod 576p25": {
+    "scaleFilter": {
+      "name": "format=nv12,hwupload,scale_vaapi"
+    },
+    "inputOptions": [
+      "-vaapi_device /dev/dri/renderD128"
+    ],
+    "outputOptions": [
+      "-quality 1",
+      "-b:v 1885333",
+      "-bufsize 3770666"
+    ]
+  },
+  "vaapi vendor=0x8086 decode=sw quality=quality live stream 0 1080p30": {
+    "scaleFilter": {
+      "name": "format=nv12,hwupload,scale_vaapi"
+    },
+    "inputOptions": [
+      "-vaapi_device /dev/dri/renderD128"
+    ],
+    "outputOptions": [
+      "-quality 1",
+      "-r:v:0 30",
+      "-profile:v:0 high",
+      "-level:v:0 3.1",
+      "-g:v:0 60",
+      "-b:v:0 5200000",
+      "-bufsize 10400000"
+    ]
+  },
+  "vaapi vendor=0x8086 decode=sw quality=quality live stream 1 720p30": {
+    "scaleFilter": {
+      "name": "format=nv12,hwupload,scale_vaapi"
+    },
+    "inputOptions": [],
+    "outputOptions": [
+      "-quality 1",
+      "-r:v:1 30",
+      "-profile:v:1 high",
+      "-level:v:1 3.1",
+      "-g:v:1 60",
+      "-b:v:1 2800000",
+      "-bufsize 5600000"
+    ]
+  },
+  "vaapi vendor=0x8086 decode=sw quality=quality live stream 2 360p30": {
+    "scaleFilter": {
+      "name": "format=nv12,hwupload,scale_vaapi"
+    },
+    "inputOptions": [],
+    "outputOptions": [
+      "-quality 1",
+      "-r:v:2 30",
+      "-profile:v:2 high",
+      "-level:v:2 3.1",
+      "-g:v:2 60",
+      "-b:v:2 780000",
+      "-bufsize 1560000"
+    ]
+  },
+  "nvenc decode=sw quality=quality vod 1080p30": {
+    "scaleFilter": {
+      "name": "format=nv12,hwupload_cuda,scale_cuda"
+    },
+    "inputOptions": [
+      "-init_hw_device cuda=cu:0",
+      "-filter_hw_device cu"
+    ],
+    "outputOptions": [
+      "-preset p7",
+      "-pix_fmt:v cuda",
+      "-profile:v high",
+      "-rc:v vbr",
+      "-b:v 5200000",
+      "-maxrate:v 5200000",
+      "-bufsize 10400000"
+    ]
+  },
+  "nvenc decode=sw quality=quality vod 720p60": {
+    "scaleFilter": {
+      "name": "format=nv12,hwupload_cuda,scale_cuda"
+    },
+    "inputOptions": [
+      "-init_hw_device cuda=cu:0",
+      "-filter_hw_device cu"
+    ],
+    "outputOptions": [
+      "-preset p7",
+      "-pix_fmt:v cuda",
+      "-profile:v high",
+      "-rc:v vbr",
+      "-b:v 3919999",
+      "-maxrate:v 3919999",
+      "-bufsize 7839998"
+    ]
+  },
+  "nvenc decode=sw quality=quality vod 576p25": {
+    "scaleFilter": {
+      "name": "format=nv12,hwupload_cuda,scale_cuda"
+    },
+    "inputOptions": [
+      "-init_hw_device cuda=cu:0",
+      "-filter_hw_device cu"
+    ],
+    "outputOptions": [
+      "-preset p7",
+      "-pix_fmt:v cuda",
+      "-profile:v high",
+      "-rc:v vbr",
+      "-b:v 1885333",
+      "-maxrate:v 1885333",
+      "-bufsize 3770666"
+    ]
+  },
+  "nvenc decode=sw quality=quality live stream 0 1080p30": {
+    "scaleFilter": {
+      "name": "format=nv12,hwupload_cuda,scale_cuda"
+    },
+    "inputOptions": [
+      "-init_hw_device cuda=cu:0",
+      "-filter_hw_device cu"
+    ],
+    "outputOptions": [
+      "-preset p7",
+      "-r:v:0 30",
+      "-g:v:0 60",
+      "-pix_fmt:v:0 cuda",
+      "-profile:v:0 high",
+      "-rc:v:0 vbr",
+      "-b:v:0 5200000",
+      "-maxrate:v:0 5200000",
+      "-bufsize 10400000"
+    ]
+  },
+  "nvenc decode=sw quality=quality live stream 1 720p30": {
+    "scaleFilter": {
+      "name": "format=nv12,hwupload_cuda,scale_cuda"
+    },
+    "inputOptions": [],
+    "outputOptions": [
+      "-preset p7",
+      "-r:v:1 30",
+      "-g:v:1 60",
+      "-pix_fmt:v:1 cuda",
+      "-profile:v:1 high",
+      "-rc:v:1 vbr",
+      "-b:v:1 2800000",
+      "-maxrate:v:1 2800000",
+      "-bufsize 5600000"
+    ]
+  },
+  "nvenc decode=sw quality=quality live stream 2 360p30": {
+    "scaleFilter": {
+      "name": "format=nv12,hwupload_cuda,scale_cuda"
+    },
+    "inputOptions": [],
+    "outputOptions": [
+      "-preset p7",
+      "-r:v:2 30",
+      "-g:v:2 60",
+      "-pix_fmt:v:2 cuda",
+      "-profile:v:2 high",
+      "-rc:v:2 vbr",
+      "-b:v:2 780000",
+      "-maxrate:v:2 780000",
+      "-bufsize 1560000"
+    ]
+  },
+  "vaapi vendor=0x8086 decode=sw quality=balanced vod 1080p30": {
+    "scaleFilter": {
+      "name": "format=nv12,hwupload,scale_vaapi"
+    },
+    "inputOptions": [
+      "-vaapi_device /dev/dri/renderD128"
+    ],
+    "outputOptions": [
+      "-quality 4",
+      "-b:v 5200000",
+      "-bufsize 10400000"
+    ]
+  },
+  "vaapi vendor=0x8086 decode=sw quality=balanced vod 720p60": {
+    "scaleFilter": {
+      "name": "format=nv12,hwupload,scale_vaapi"
+    },
+    "inputOptions": [
+      "-vaapi_device /dev/dri/renderD128"
+    ],
+    "outputOptions": [
+      "-quality 4",
+      "-b:v 3919999",
+      "-bufsize 7839998"
+    ]
+  },
+  "vaapi vendor=0x8086 decode=sw quality=balanced vod 576p25": {
+    "scaleFilter": {
+      "name": "format=nv12,hwupload,scale_vaapi"
+    },
+    "inputOptions": [
+      "-vaapi_device /dev/dri/renderD128"
+    ],
+    "outputOptions": [
+      "-quality 4",
+      "-b:v 1885333",
+      "-bufsize 3770666"
+    ]
+  },
+  "vaapi vendor=0x8086 decode=sw quality=balanced live stream 0 1080p30": {
+    "scaleFilter": {
+      "name": "format=nv12,hwupload,scale_vaapi"
+    },
+    "inputOptions": [
+      "-vaapi_device /dev/dri/renderD128"
+    ],
+    "outputOptions": [
+      "-quality 4",
+      "-r:v:0 30",
+      "-profile:v:0 high",
+      "-level:v:0 3.1",
+      "-g:v:0 60",
+      "-b:v:0 5200000",
+      "-bufsize 10400000"
+    ]
+  },
+  "vaapi vendor=0x8086 decode=sw quality=balanced live stream 1 720p30": {
+    "scaleFilter": {
+      "name": "format=nv12,hwupload,scale_vaapi"
+    },
+    "inputOptions": [],
+    "outputOptions": [
+      "-quality 4",
+      "-r:v:1 30",
+      "-profile:v:1 high",
+      "-level:v:1 3.1",
+      "-g:v:1 60",
+      "-b:v:1 2800000",
+      "-bufsize 5600000"
+    ]
+  },
+  "vaapi vendor=0x8086 decode=sw quality=balanced live stream 2 360p30": {
+    "scaleFilter": {
+      "name": "format=nv12,hwupload,scale_vaapi"
+    },
+    "inputOptions": [],
+    "outputOptions": [
+      "-quality 4",
+      "-r:v:2 30",
+      "-profile:v:2 high",
+      "-level:v:2 3.1",
+      "-g:v:2 60",
+      "-b:v:2 780000",
+      "-bufsize 1560000"
+    ]
+  },
+  "nvenc decode=sw quality=balanced vod 1080p30": {
+    "scaleFilter": {
+      "name": "format=nv12,hwupload_cuda,scale_cuda"
+    },
+    "inputOptions": [
+      "-init_hw_device cuda=cu:0",
+      "-filter_hw_device cu"
+    ],
+    "outputOptions": [
+      "-preset p4",
+      "-pix_fmt:v cuda",
+      "-profile:v high",
+      "-rc:v vbr",
+      "-b:v 5200000",
+      "-maxrate:v 5200000",
+      "-bufsize 10400000"
+    ]
+  },
+  "nvenc decode=sw quality=balanced vod 720p60": {
+    "scaleFilter": {
+      "name": "format=nv12,hwupload_cuda,scale_cuda"
+    },
+    "inputOptions": [
+      "-init_hw_device cuda=cu:0",
+      "-filter_hw_device cu"
+    ],
+    "outputOptions": [
+      "-preset p4",
+      "-pix_fmt:v cuda",
+      "-profile:v high",
+      "-rc:v vbr",
+      "-b:v 3919999",
+      "-maxrate:v 3919999",
+      "-bufsize 7839998"
+    ]
+  },
+  "nvenc decode=sw quality=balanced vod 576p25": {
+    "scaleFilter": {
+      "name": "format=nv12,hwupload_cuda,scale_cuda"
+    },
+    "inputOptions": [
+      "-init_hw_device cuda=cu:0",
+      "-filter_hw_device cu"
+    ],
+    "outputOptions": [
+      "-preset p4",
+      "-pix_fmt:v cuda",
+      "-profile:v high",
+      "-rc:v vbr",
+      "-b:v 1885333",
+      "-maxrate:v 1885333",
+      "-bufsize 3770666"
+    ]
+  },
+  "nvenc decode=sw quality=balanced live stream 0 1080p30": {
+    "scaleFilter": {
+      "name": "format=nv12,hwupload_cuda,scale_cuda"
+    },
+    "inputOptions": [
+      "-init_hw_device cuda=cu:0",
+      "-filter_hw_device cu"
+    ],
+    "outputOptions": [
+      "-preset p4",
+      "-r:v:0 30",
+      "-g:v:0 60",
+      "-pix_fmt:v:0 cuda",
+      "-profile:v:0 high",
+      "-rc:v:0 vbr",
+      "-b:v:0 5200000",
+      "-maxrate:v:0 5200000",
+      "-bufsize 10400000"
+    ]
+  },
+  "nvenc decode=sw quality=balanced live stream 1 720p30": {
+    "scaleFilter": {
+      "name": "format=nv12,hwupload_cuda,scale_cuda"
+    },
+    "inputOptions": [],
+    "outputOptions": [
+      "-preset p4",
+      "-r:v:1 30",
+      "-g:v:1 60",
+      "-pix_fmt:v:1 cuda",
+      "-profile:v:1 high",
+      "-rc:v:1 vbr",
+      "-b:v:1 2800000",
+      "-maxrate:v:1 2800000",
+      "-bufsize 5600000"
+    ]
+  },
+  "nvenc decode=sw quality=balanced live stream 2 360p30": {
+    "scaleFilter": {
+      "name": "format=nv12,hwupload_cuda,scale_cuda"
+    },
+    "inputOptions": [],
+    "outputOptions": [
+      "-preset p4",
+      "-r:v:2 30",
+      "-g:v:2 60",
+      "-pix_fmt:v:2 cuda",
+      "-profile:v:2 high",
+      "-rc:v:2 vbr",
+      "-b:v:2 780000",
+      "-maxrate:v:2 780000",
+      "-bufsize 1560000"
+    ]
+  },
+  "vaapi vendor=0x8086 decode=sw quality=speed vod 1080p30": {
+    "scaleFilter": {
+      "name": "format=nv12,hwupload,scale_vaapi"
+    },
+    "inputOptions": [
+      "-vaapi_device /dev/dri/renderD128"
+    ],
+    "outputOptions": [
+      "-quality 7",
+      "-b:v 5200000",
+      "-bufsize 10400000"
+    ]
+  },
+  "vaapi vendor=0x8086 decode=sw quality=speed vod 720p60": {
+    "scaleFilter": {
+      "name": "format=nv12,hwupload,scale_vaapi"
+    },
+    "inputOptions": [
+      "-vaapi_device /dev/dri/renderD128"
+    ],
+    "outputOptions": [
+      "-quality 7",
+      "-b:v 3919999",
+      "-bufsize 7839998"
+    ]
+  },
+  "vaapi vendor=0x8086 decode=sw quality=speed vod 576p25": {
+    "scaleFilter": {
+      "name": "format=nv12,hwupload,scale_vaapi"
+    },
+    "inputOptions": [
+      "-vaapi_device /dev/dri/renderD128"
+    ],
+    "outputOptions": [
+      "-quality 7",
+      "-b:v 1885333",
+      "-bufsize 3770666"
+    ]
+  },
+  "vaapi vendor=0x8086 decode=sw quality=speed live stream 0 1080p30": {
+    "scaleFilter": {
+      "name": "format=nv12,hwupload,scale_vaapi"
+    },
+    "inputOptions": [
+      "-vaapi_device /dev/dri/renderD128"
+    ],
+    "outputOptions": [
+      "-quality 7",
+      "-r:v:0 30",
+      "-profile:v:0 high",
+      "-level:v:0 3.1",
+      "-g:v:0 60",
+      "-b:v:0 5200000",
+      "-bufsize 10400000"
+    ]
+  },
+  "vaapi vendor=0x8086 decode=sw quality=speed live stream 1 720p30": {
+    "scaleFilter": {
+      "name": "format=nv12,hwupload,scale_vaapi"
+    },
+    "inputOptions": [],
+    "outputOptions": [
+      "-quality 7",
+      "-r:v:1 30",
+      "-profile:v:1 high",
+      "-level:v:1 3.1",
+      "-g:v:1 60",
+      "-b:v:1 2800000",
+      "-bufsize 5600000"
+    ]
+  },
+  "vaapi vendor=0x8086 decode=sw quality=speed live stream 2 360p30": {
+    "scaleFilter": {
+      "name": "format=nv12,hwupload,scale_vaapi"
+    },
+    "inputOptions": [],
+    "outputOptions": [
+      "-quality 7",
+      "-r:v:2 30",
+      "-profile:v:2 high",
+      "-level:v:2 3.1",
+      "-g:v:2 60",
+      "-b:v:2 780000",
+      "-bufsize 1560000"
+    ]
+  },
+  "nvenc decode=sw quality=speed vod 1080p30": {
+    "scaleFilter": {
+      "name": "format=nv12,hwupload_cuda,scale_cuda"
+    },
+    "inputOptions": [
+      "-init_hw_device cuda=cu:0",
+      "-filter_hw_device cu"
+    ],
+    "outputOptions": [
+      "-preset p1",
+      "-pix_fmt:v cuda",
+      "-profile:v high",
+      "-rc:v vbr",
+      "-b:v 5200000",
+      "-maxrate:v 5200000",
+      "-bufsize 10400000"
+    ]
+  },
+  "nvenc decode=sw quality=speed vod 720p60": {
+    "scaleFilter": {
+      "name": "format=nv12,hwupload_cuda,scale_cuda"
+    },
+    "inputOptions": [
+      "-init_hw_device cuda=cu:0",
+      "-filter_hw_device cu"
+    ],
+    "outputOptions": [
+      "-preset p1",
+      "-pix_fmt:v cuda",
+      "-profile:v high",
+      "-rc:v vbr",
+      "-b:v 3919999",
+      "-maxrate:v 3919999",
+      "-bufsize 7839998"
+    ]
+  },
+  "nvenc decode=sw quality=speed vod 576p25": {
+    "scaleFilter": {
+      "name": "format=nv12,hwupload_cuda,scale_cuda"
+    },
+    "inputOptions": [
+      "-init_hw_device cuda=cu:0",
+      "-filter_hw_device cu"
+    ],
+    "outputOptions": [
+      "-preset p1",
+      "-pix_fmt:v cuda",
+      "-profile:v high",
+      "-rc:v vbr",
+      "-b:v 1885333",
+      "-maxrate:v 1885333",
+      "-bufsize 3770666"
+    ]
+  },
+  "nvenc decode=sw quality=speed live stream 0 1080p30": {
+    "scaleFilter": {
+      "name": "format=nv12,hwupload_cuda,scale_cuda"
+    },
+    "inputOptions": [
+      "-init_hw_device cuda=cu:0",
+      "-filter_hw_device cu"
+    ],
+    "outputOptions": [
+      "-preset p1",
+      "-r:v:0 30",
+      "-g:v:0 60",
+      "-pix_fmt:v:0 cuda",
+      "-profile:v:0 high",
+      "-rc:v:0 vbr",
+      "-b:v:0 5200000",
+      "-maxrate:v:0 5200000",
+      "-bufsize 10400000"
+    ]
+  },
+  "nvenc decode=sw quality=speed live stream 1 720p30": {
+    "scaleFilter": {
+      "name": "format=nv12,hwupload_cuda,scale_cuda"
+    },
+    "inputOptions": [],
+    "outputOptions": [
+      "-preset p1",
+      "-r:v:1 30",
+      "-g:v:1 60",
+      "-pix_fmt:v:1 cuda",
+      "-profile:v:1 high",
+      "-rc:v:1 vbr",
+      "-b:v:1 2800000",
+      "-maxrate:v:1 2800000",
+      "-bufsize 5600000"
+    ]
+  },
+  "nvenc decode=sw quality=speed live stream 2 360p30": {
+    "scaleFilter": {
+      "name": "format=nv12,hwupload_cuda,scale_cuda"
+    },
+    "inputOptions": [],
+    "outputOptions": [
+      "-preset p1",
+      "-r:v:2 30",
+      "-g:v:2 60",
+      "-pix_fmt:v:2 cuda",
+      "-profile:v:2 high",
+      "-rc:v:2 vbr",
+      "-b:v:2 780000",
+      "-maxrate:v:2 780000",
+      "-bufsize 1560000"
+    ]
+  },
+  "vaapi vendor=0x8086 decode=sw quality=driver-default vod 1080p30": {
+    "scaleFilter": {
+      "name": "format=nv12,hwupload,scale_vaapi"
+    },
+    "inputOptions": [
+      "-vaapi_device /dev/dri/renderD128"
+    ],
+    "outputOptions": [
+      "-b:v 5200000",
+      "-bufsize 10400000"
+    ]
+  },
+  "vaapi vendor=0x8086 decode=sw quality=driver-default vod 720p60": {
+    "scaleFilter": {
+      "name": "format=nv12,hwupload,scale_vaapi"
+    },
+    "inputOptions": [
+      "-vaapi_device /dev/dri/renderD128"
+    ],
+    "outputOptions": [
+      "-b:v 3919999",
+      "-bufsize 7839998"
+    ]
+  },
+  "vaapi vendor=0x8086 decode=sw quality=driver-default vod 576p25": {
+    "scaleFilter": {
+      "name": "format=nv12,hwupload,scale_vaapi"
+    },
+    "inputOptions": [
+      "-vaapi_device /dev/dri/renderD128"
+    ],
+    "outputOptions": [
+      "-b:v 1885333",
+      "-bufsize 3770666"
+    ]
+  },
+  "vaapi vendor=0x8086 decode=sw quality=driver-default live stream 0 1080p30": {
+    "scaleFilter": {
+      "name": "format=nv12,hwupload,scale_vaapi"
+    },
+    "inputOptions": [
+      "-vaapi_device /dev/dri/renderD128"
+    ],
+    "outputOptions": [
+      "-r:v:0 30",
+      "-profile:v:0 high",
+      "-level:v:0 3.1",
+      "-g:v:0 60",
+      "-b:v:0 5200000",
+      "-bufsize 10400000"
+    ]
+  },
+  "vaapi vendor=0x8086 decode=sw quality=driver-default live stream 1 720p30": {
+    "scaleFilter": {
+      "name": "format=nv12,hwupload,scale_vaapi"
+    },
+    "inputOptions": [],
+    "outputOptions": [
+      "-r:v:1 30",
+      "-profile:v:1 high",
+      "-level:v:1 3.1",
+      "-g:v:1 60",
+      "-b:v:1 2800000",
+      "-bufsize 5600000"
+    ]
+  },
+  "vaapi vendor=0x8086 decode=sw quality=driver-default live stream 2 360p30": {
+    "scaleFilter": {
+      "name": "format=nv12,hwupload,scale_vaapi"
+    },
+    "inputOptions": [],
+    "outputOptions": [
+      "-r:v:2 30",
+      "-profile:v:2 high",
+      "-level:v:2 3.1",
+      "-g:v:2 60",
+      "-b:v:2 780000",
+      "-bufsize 1560000"
+    ]
+  },
+  "nvenc decode=sw quality=driver-default vod 1080p30": {
+    "scaleFilter": {
+      "name": "format=nv12,hwupload_cuda,scale_cuda"
+    },
+    "inputOptions": [
+      "-init_hw_device cuda=cu:0",
+      "-filter_hw_device cu"
+    ],
+    "outputOptions": [
+      "-pix_fmt:v cuda",
+      "-profile:v high",
+      "-rc:v vbr",
+      "-b:v 5200000",
+      "-maxrate:v 5200000",
+      "-bufsize 10400000"
+    ]
+  },
+  "nvenc decode=sw quality=driver-default vod 720p60": {
+    "scaleFilter": {
+      "name": "format=nv12,hwupload_cuda,scale_cuda"
+    },
+    "inputOptions": [
+      "-init_hw_device cuda=cu:0",
+      "-filter_hw_device cu"
+    ],
+    "outputOptions": [
+      "-pix_fmt:v cuda",
+      "-profile:v high",
+      "-rc:v vbr",
+      "-b:v 3919999",
+      "-maxrate:v 3919999",
+      "-bufsize 7839998"
+    ]
+  },
+  "nvenc decode=sw quality=driver-default vod 576p25": {
+    "scaleFilter": {
+      "name": "format=nv12,hwupload_cuda,scale_cuda"
+    },
+    "inputOptions": [
+      "-init_hw_device cuda=cu:0",
+      "-filter_hw_device cu"
+    ],
+    "outputOptions": [
+      "-pix_fmt:v cuda",
+      "-profile:v high",
+      "-rc:v vbr",
+      "-b:v 1885333",
+      "-maxrate:v 1885333",
+      "-bufsize 3770666"
+    ]
+  },
+  "nvenc decode=sw quality=driver-default live stream 0 1080p30": {
+    "scaleFilter": {
+      "name": "format=nv12,hwupload_cuda,scale_cuda"
+    },
+    "inputOptions": [
+      "-init_hw_device cuda=cu:0",
+      "-filter_hw_device cu"
+    ],
+    "outputOptions": [
+      "-r:v:0 30",
+      "-g:v:0 60",
+      "-pix_fmt:v:0 cuda",
+      "-profile:v:0 high",
+      "-rc:v:0 vbr",
+      "-b:v:0 5200000",
+      "-maxrate:v:0 5200000",
+      "-bufsize 10400000"
+    ]
+  },
+  "nvenc decode=sw quality=driver-default live stream 1 720p30": {
+    "scaleFilter": {
+      "name": "format=nv12,hwupload_cuda,scale_cuda"
+    },
+    "inputOptions": [],
+    "outputOptions": [
+      "-r:v:1 30",
+      "-g:v:1 60",
+      "-pix_fmt:v:1 cuda",
+      "-profile:v:1 high",
+      "-rc:v:1 vbr",
+      "-b:v:1 2800000",
+      "-maxrate:v:1 2800000",
+      "-bufsize 5600000"
+    ]
+  },
+  "nvenc decode=sw quality=driver-default live stream 2 360p30": {
+    "scaleFilter": {
+      "name": "format=nv12,hwupload_cuda,scale_cuda"
+    },
+    "inputOptions": [],
+    "outputOptions": [
+      "-r:v:2 30",
+      "-g:v:2 60",
+      "-pix_fmt:v:2 cuda",
+      "-profile:v:2 high",
+      "-rc:v:2 vbr",
+      "-b:v:2 780000",
+      "-maxrate:v:2 780000",
+      "-bufsize 1560000"
+    ]
+  },
+  "vaapi vendor=0x8086 decode=hw quality=quality vod 1080p30": {
+    "scaleFilter": {
+      "name": "scale_vaapi=format=nv12,scale_vaapi"
+    },
+    "inputOptions": [
+      "-hwaccel vaapi",
+      "-vaapi_device /dev/dri/renderD128",
+      "-hwaccel_output_format vaapi"
+    ],
+    "outputOptions": [
+      "-quality 1",
+      "-b:v 5200000",
+      "-bufsize 10400000"
+    ]
+  },
+  "vaapi vendor=0x8086 decode=hw quality=quality vod 720p60": {
+    "scaleFilter": {
+      "name": "scale_vaapi=format=nv12,scale_vaapi"
+    },
+    "inputOptions": [
+      "-hwaccel vaapi",
+      "-vaapi_device /dev/dri/renderD128",
+      "-hwaccel_output_format vaapi"
+    ],
+    "outputOptions": [
+      "-quality 1",
+      "-b:v 3919999",
+      "-bufsize 7839998"
+    ]
+  },
+  "vaapi vendor=0x8086 decode=hw quality=quality vod 576p25": {
+    "scaleFilter": {
+      "name": "scale_vaapi=format=nv12,scale_vaapi"
+    },
+    "inputOptions": [
+      "-hwaccel vaapi",
+      "-vaapi_device /dev/dri/renderD128",
+      "-hwaccel_output_format vaapi"
+    ],
+    "outputOptions": [
+      "-quality 1",
+      "-b:v 1885333",
+      "-bufsize 3770666"
+    ]
+  },
+  "vaapi vendor=0x8086 decode=hw quality=quality live stream 0 1080p30": {
+    "scaleFilter": {
+      "name": "scale_vaapi=format=nv12,scale_vaapi"
+    },
+    "inputOptions": [
+      "-hwaccel vaapi",
+      "-vaapi_device /dev/dri/renderD128",
+      "-hwaccel_output_format vaapi"
+    ],
+    "outputOptions": [
+      "-quality 1",
+      "-r:v:0 30",
+      "-profile:v:0 high",
+      "-level:v:0 3.1",
+      "-g:v:0 60",
+      "-b:v:0 5200000",
+      "-bufsize 10400000"
+    ]
+  },
+  "vaapi vendor=0x8086 decode=hw quality=quality live stream 1 720p30": {
+    "scaleFilter": {
+      "name": "scale_vaapi=format=nv12,scale_vaapi"
+    },
+    "inputOptions": [],
+    "outputOptions": [
+      "-quality 1",
+      "-r:v:1 30",
+      "-profile:v:1 high",
+      "-level:v:1 3.1",
+      "-g:v:1 60",
+      "-b:v:1 2800000",
+      "-bufsize 5600000"
+    ]
+  },
+  "vaapi vendor=0x8086 decode=hw quality=quality live stream 2 360p30": {
+    "scaleFilter": {
+      "name": "scale_vaapi=format=nv12,scale_vaapi"
+    },
+    "inputOptions": [],
+    "outputOptions": [
+      "-quality 1",
+      "-r:v:2 30",
+      "-profile:v:2 high",
+      "-level:v:2 3.1",
+      "-g:v:2 60",
+      "-b:v:2 780000",
+      "-bufsize 1560000"
+    ]
+  },
+  "nvenc decode=hw quality=quality vod 1080p30": {
+    "scaleFilter": {
+      "name": "scale_cuda=format=nv12,scale_cuda"
+    },
+    "inputOptions": [
+      "-hwaccel cuda",
+      "-hwaccel_device 0",
+      "-hwaccel_output_format cuda"
+    ],
+    "outputOptions": [
+      "-preset p7",
+      "-pix_fmt:v cuda",
+      "-profile:v high",
+      "-rc:v vbr",
+      "-b:v 5200000",
+      "-maxrate:v 5200000",
+      "-bufsize 10400000"
+    ]
+  },
+  "nvenc decode=hw quality=quality vod 720p60": {
+    "scaleFilter": {
+      "name": "scale_cuda=format=nv12,scale_cuda"
+    },
+    "inputOptions": [
+      "-hwaccel cuda",
+      "-hwaccel_device 0",
+      "-hwaccel_output_format cuda"
+    ],
+    "outputOptions": [
+      "-preset p7",
+      "-pix_fmt:v cuda",
+      "-profile:v high",
+      "-rc:v vbr",
+      "-b:v 3919999",
+      "-maxrate:v 3919999",
+      "-bufsize 7839998"
+    ]
+  },
+  "nvenc decode=hw quality=quality vod 576p25": {
+    "scaleFilter": {
+      "name": "scale_cuda=format=nv12,scale_cuda"
+    },
+    "inputOptions": [
+      "-hwaccel cuda",
+      "-hwaccel_device 0",
+      "-hwaccel_output_format cuda"
+    ],
+    "outputOptions": [
+      "-preset p7",
+      "-pix_fmt:v cuda",
+      "-profile:v high",
+      "-rc:v vbr",
+      "-b:v 1885333",
+      "-maxrate:v 1885333",
+      "-bufsize 3770666"
+    ]
+  },
+  "nvenc decode=hw quality=quality live stream 0 1080p30": {
+    "scaleFilter": {
+      "name": "scale_cuda=format=nv12,scale_cuda"
+    },
+    "inputOptions": [
+      "-hwaccel cuda",
+      "-hwaccel_device 0",
+      "-hwaccel_output_format cuda"
+    ],
+    "outputOptions": [
+      "-preset p7",
+      "-r:v:0 30",
+      "-g:v:0 60",
+      "-pix_fmt:v:0 cuda",
+      "-profile:v:0 high",
+      "-rc:v:0 vbr",
+      "-b:v:0 5200000",
+      "-maxrate:v:0 5200000",
+      "-bufsize 10400000"
+    ]
+  },
+  "nvenc decode=hw quality=quality live stream 1 720p30": {
+    "scaleFilter": {
+      "name": "scale_cuda=format=nv12,scale_cuda"
+    },
+    "inputOptions": [],
+    "outputOptions": [
+      "-preset p7",
+      "-r:v:1 30",
+      "-g:v:1 60",
+      "-pix_fmt:v:1 cuda",
+      "-profile:v:1 high",
+      "-rc:v:1 vbr",
+      "-b:v:1 2800000",
+      "-maxrate:v:1 2800000",
+      "-bufsize 5600000"
+    ]
+  },
+  "nvenc decode=hw quality=quality live stream 2 360p30": {
+    "scaleFilter": {
+      "name": "scale_cuda=format=nv12,scale_cuda"
+    },
+    "inputOptions": [],
+    "outputOptions": [
+      "-preset p7",
+      "-r:v:2 30",
+      "-g:v:2 60",
+      "-pix_fmt:v:2 cuda",
+      "-profile:v:2 high",
+      "-rc:v:2 vbr",
+      "-b:v:2 780000",
+      "-maxrate:v:2 780000",
+      "-bufsize 1560000"
+    ]
+  },
+  "vaapi vendor=0x8086 decode=hw quality=balanced vod 1080p30": {
+    "scaleFilter": {
+      "name": "scale_vaapi=format=nv12,scale_vaapi"
+    },
+    "inputOptions": [
+      "-hwaccel vaapi",
+      "-vaapi_device /dev/dri/renderD128",
+      "-hwaccel_output_format vaapi"
+    ],
+    "outputOptions": [
+      "-quality 4",
+      "-b:v 5200000",
+      "-bufsize 10400000"
+    ]
+  },
+  "vaapi vendor=0x8086 decode=hw quality=balanced vod 720p60": {
+    "scaleFilter": {
+      "name": "scale_vaapi=format=nv12,scale_vaapi"
+    },
+    "inputOptions": [
+      "-hwaccel vaapi",
+      "-vaapi_device /dev/dri/renderD128",
+      "-hwaccel_output_format vaapi"
+    ],
+    "outputOptions": [
+      "-quality 4",
+      "-b:v 3919999",
+      "-bufsize 7839998"
+    ]
+  },
+  "vaapi vendor=0x8086 decode=hw quality=balanced vod 576p25": {
+    "scaleFilter": {
+      "name": "scale_vaapi=format=nv12,scale_vaapi"
+    },
+    "inputOptions": [
+      "-hwaccel vaapi",
+      "-vaapi_device /dev/dri/renderD128",
+      "-hwaccel_output_format vaapi"
+    ],
+    "outputOptions": [
+      "-quality 4",
+      "-b:v 1885333",
+      "-bufsize 3770666"
+    ]
+  },
+  "vaapi vendor=0x8086 decode=hw quality=balanced live stream 0 1080p30": {
+    "scaleFilter": {
+      "name": "scale_vaapi=format=nv12,scale_vaapi"
+    },
+    "inputOptions": [
+      "-hwaccel vaapi",
+      "-vaapi_device /dev/dri/renderD128",
+      "-hwaccel_output_format vaapi"
+    ],
+    "outputOptions": [
+      "-quality 4",
+      "-r:v:0 30",
+      "-profile:v:0 high",
+      "-level:v:0 3.1",
+      "-g:v:0 60",
+      "-b:v:0 5200000",
+      "-bufsize 10400000"
+    ]
+  },
+  "vaapi vendor=0x8086 decode=hw quality=balanced live stream 1 720p30": {
+    "scaleFilter": {
+      "name": "scale_vaapi=format=nv12,scale_vaapi"
+    },
+    "inputOptions": [],
+    "outputOptions": [
+      "-quality 4",
+      "-r:v:1 30",
+      "-profile:v:1 high",
+      "-level:v:1 3.1",
+      "-g:v:1 60",
+      "-b:v:1 2800000",
+      "-bufsize 5600000"
+    ]
+  },
+  "vaapi vendor=0x8086 decode=hw quality=balanced live stream 2 360p30": {
+    "scaleFilter": {
+      "name": "scale_vaapi=format=nv12,scale_vaapi"
+    },
+    "inputOptions": [],
+    "outputOptions": [
+      "-quality 4",
+      "-r:v:2 30",
+      "-profile:v:2 high",
+      "-level:v:2 3.1",
+      "-g:v:2 60",
+      "-b:v:2 780000",
+      "-bufsize 1560000"
+    ]
+  },
+  "nvenc decode=hw quality=balanced vod 1080p30": {
+    "scaleFilter": {
+      "name": "scale_cuda=format=nv12,scale_cuda"
+    },
+    "inputOptions": [
+      "-hwaccel cuda",
+      "-hwaccel_device 0",
+      "-hwaccel_output_format cuda"
+    ],
+    "outputOptions": [
+      "-preset p4",
+      "-pix_fmt:v cuda",
+      "-profile:v high",
+      "-rc:v vbr",
+      "-b:v 5200000",
+      "-maxrate:v 5200000",
+      "-bufsize 10400000"
+    ]
+  },
+  "nvenc decode=hw quality=balanced vod 720p60": {
+    "scaleFilter": {
+      "name": "scale_cuda=format=nv12,scale_cuda"
+    },
+    "inputOptions": [
+      "-hwaccel cuda",
+      "-hwaccel_device 0",
+      "-hwaccel_output_format cuda"
+    ],
+    "outputOptions": [
+      "-preset p4",
+      "-pix_fmt:v cuda",
+      "-profile:v high",
+      "-rc:v vbr",
+      "-b:v 3919999",
+      "-maxrate:v 3919999",
+      "-bufsize 7839998"
+    ]
+  },
+  "nvenc decode=hw quality=balanced vod 576p25": {
+    "scaleFilter": {
+      "name": "scale_cuda=format=nv12,scale_cuda"
+    },
+    "inputOptions": [
+      "-hwaccel cuda",
+      "-hwaccel_device 0",
+      "-hwaccel_output_format cuda"
+    ],
+    "outputOptions": [
+      "-preset p4",
+      "-pix_fmt:v cuda",
+      "-profile:v high",
+      "-rc:v vbr",
+      "-b:v 1885333",
+      "-maxrate:v 1885333",
+      "-bufsize 3770666"
+    ]
+  },
+  "nvenc decode=hw quality=balanced live stream 0 1080p30": {
+    "scaleFilter": {
+      "name": "scale_cuda=format=nv12,scale_cuda"
+    },
+    "inputOptions": [
+      "-hwaccel cuda",
+      "-hwaccel_device 0",
+      "-hwaccel_output_format cuda"
+    ],
+    "outputOptions": [
+      "-preset p4",
+      "-r:v:0 30",
+      "-g:v:0 60",
+      "-pix_fmt:v:0 cuda",
+      "-profile:v:0 high",
+      "-rc:v:0 vbr",
+      "-b:v:0 5200000",
+      "-maxrate:v:0 5200000",
+      "-bufsize 10400000"
+    ]
+  },
+  "nvenc decode=hw quality=balanced live stream 1 720p30": {
+    "scaleFilter": {
+      "name": "scale_cuda=format=nv12,scale_cuda"
+    },
+    "inputOptions": [],
+    "outputOptions": [
+      "-preset p4",
+      "-r:v:1 30",
+      "-g:v:1 60",
+      "-pix_fmt:v:1 cuda",
+      "-profile:v:1 high",
+      "-rc:v:1 vbr",
+      "-b:v:1 2800000",
+      "-maxrate:v:1 2800000",
+      "-bufsize 5600000"
+    ]
+  },
+  "nvenc decode=hw quality=balanced live stream 2 360p30": {
+    "scaleFilter": {
+      "name": "scale_cuda=format=nv12,scale_cuda"
+    },
+    "inputOptions": [],
+    "outputOptions": [
+      "-preset p4",
+      "-r:v:2 30",
+      "-g:v:2 60",
+      "-pix_fmt:v:2 cuda",
+      "-profile:v:2 high",
+      "-rc:v:2 vbr",
+      "-b:v:2 780000",
+      "-maxrate:v:2 780000",
+      "-bufsize 1560000"
+    ]
+  },
+  "vaapi vendor=0x8086 decode=hw quality=speed vod 1080p30": {
+    "scaleFilter": {
+      "name": "scale_vaapi=format=nv12,scale_vaapi"
+    },
+    "inputOptions": [
+      "-hwaccel vaapi",
+      "-vaapi_device /dev/dri/renderD128",
+      "-hwaccel_output_format vaapi"
+    ],
+    "outputOptions": [
+      "-quality 7",
+      "-b:v 5200000",
+      "-bufsize 10400000"
+    ]
+  },
+  "vaapi vendor=0x8086 decode=hw quality=speed vod 720p60": {
+    "scaleFilter": {
+      "name": "scale_vaapi=format=nv12,scale_vaapi"
+    },
+    "inputOptions": [
+      "-hwaccel vaapi",
+      "-vaapi_device /dev/dri/renderD128",
+      "-hwaccel_output_format vaapi"
+    ],
+    "outputOptions": [
+      "-quality 7",
+      "-b:v 3919999",
+      "-bufsize 7839998"
+    ]
+  },
+  "vaapi vendor=0x8086 decode=hw quality=speed vod 576p25": {
+    "scaleFilter": {
+      "name": "scale_vaapi=format=nv12,scale_vaapi"
+    },
+    "inputOptions": [
+      "-hwaccel vaapi",
+      "-vaapi_device /dev/dri/renderD128",
+      "-hwaccel_output_format vaapi"
+    ],
+    "outputOptions": [
+      "-quality 7",
+      "-b:v 1885333",
+      "-bufsize 3770666"
+    ]
+  },
+  "vaapi vendor=0x8086 decode=hw quality=speed live stream 0 1080p30": {
+    "scaleFilter": {
+      "name": "scale_vaapi=format=nv12,scale_vaapi"
+    },
+    "inputOptions": [
+      "-hwaccel vaapi",
+      "-vaapi_device /dev/dri/renderD128",
+      "-hwaccel_output_format vaapi"
+    ],
+    "outputOptions": [
+      "-quality 7",
+      "-r:v:0 30",
+      "-profile:v:0 high",
+      "-level:v:0 3.1",
+      "-g:v:0 60",
+      "-b:v:0 5200000",
+      "-bufsize 10400000"
+    ]
+  },
+  "vaapi vendor=0x8086 decode=hw quality=speed live stream 1 720p30": {
+    "scaleFilter": {
+      "name": "scale_vaapi=format=nv12,scale_vaapi"
+    },
+    "inputOptions": [],
+    "outputOptions": [
+      "-quality 7",
+      "-r:v:1 30",
+      "-profile:v:1 high",
+      "-level:v:1 3.1",
+      "-g:v:1 60",
+      "-b:v:1 2800000",
+      "-bufsize 5600000"
+    ]
+  },
+  "vaapi vendor=0x8086 decode=hw quality=speed live stream 2 360p30": {
+    "scaleFilter": {
+      "name": "scale_vaapi=format=nv12,scale_vaapi"
+    },
+    "inputOptions": [],
+    "outputOptions": [
+      "-quality 7",
+      "-r:v:2 30",
+      "-profile:v:2 high",
+      "-level:v:2 3.1",
+      "-g:v:2 60",
+      "-b:v:2 780000",
+      "-bufsize 1560000"
+    ]
+  },
+  "nvenc decode=hw quality=speed vod 1080p30": {
+    "scaleFilter": {
+      "name": "scale_cuda=format=nv12,scale_cuda"
+    },
+    "inputOptions": [
+      "-hwaccel cuda",
+      "-hwaccel_device 0",
+      "-hwaccel_output_format cuda"
+    ],
+    "outputOptions": [
+      "-preset p1",
+      "-pix_fmt:v cuda",
+      "-profile:v high",
+      "-rc:v vbr",
+      "-b:v 5200000",
+      "-maxrate:v 5200000",
+      "-bufsize 10400000"
+    ]
+  },
+  "nvenc decode=hw quality=speed vod 720p60": {
+    "scaleFilter": {
+      "name": "scale_cuda=format=nv12,scale_cuda"
+    },
+    "inputOptions": [
+      "-hwaccel cuda",
+      "-hwaccel_device 0",
+      "-hwaccel_output_format cuda"
+    ],
+    "outputOptions": [
+      "-preset p1",
+      "-pix_fmt:v cuda",
+      "-profile:v high",
+      "-rc:v vbr",
+      "-b:v 3919999",
+      "-maxrate:v 3919999",
+      "-bufsize 7839998"
+    ]
+  },
+  "nvenc decode=hw quality=speed vod 576p25": {
+    "scaleFilter": {
+      "name": "scale_cuda=format=nv12,scale_cuda"
+    },
+    "inputOptions": [
+      "-hwaccel cuda",
+      "-hwaccel_device 0",
+      "-hwaccel_output_format cuda"
+    ],
+    "outputOptions": [
+      "-preset p1",
+      "-pix_fmt:v cuda",
+      "-profile:v high",
+      "-rc:v vbr",
+      "-b:v 1885333",
+      "-maxrate:v 1885333",
+      "-bufsize 3770666"
+    ]
+  },
+  "nvenc decode=hw quality=speed live stream 0 1080p30": {
+    "scaleFilter": {
+      "name": "scale_cuda=format=nv12,scale_cuda"
+    },
+    "inputOptions": [
+      "-hwaccel cuda",
+      "-hwaccel_device 0",
+      "-hwaccel_output_format cuda"
+    ],
+    "outputOptions": [
+      "-preset p1",
+      "-r:v:0 30",
+      "-g:v:0 60",
+      "-pix_fmt:v:0 cuda",
+      "-profile:v:0 high",
+      "-rc:v:0 vbr",
+      "-b:v:0 5200000",
+      "-maxrate:v:0 5200000",
+      "-bufsize 10400000"
+    ]
+  },
+  "nvenc decode=hw quality=speed live stream 1 720p30": {
+    "scaleFilter": {
+      "name": "scale_cuda=format=nv12,scale_cuda"
+    },
+    "inputOptions": [],
+    "outputOptions": [
+      "-preset p1",
+      "-r:v:1 30",
+      "-g:v:1 60",
+      "-pix_fmt:v:1 cuda",
+      "-profile:v:1 high",
+      "-rc:v:1 vbr",
+      "-b:v:1 2800000",
+      "-maxrate:v:1 2800000",
+      "-bufsize 5600000"
+    ]
+  },
+  "nvenc decode=hw quality=speed live stream 2 360p30": {
+    "scaleFilter": {
+      "name": "scale_cuda=format=nv12,scale_cuda"
+    },
+    "inputOptions": [],
+    "outputOptions": [
+      "-preset p1",
+      "-r:v:2 30",
+      "-g:v:2 60",
+      "-pix_fmt:v:2 cuda",
+      "-profile:v:2 high",
+      "-rc:v:2 vbr",
+      "-b:v:2 780000",
+      "-maxrate:v:2 780000",
+      "-bufsize 1560000"
+    ]
+  },
+  "vaapi vendor=0x8086 decode=hw quality=driver-default vod 1080p30": {
+    "scaleFilter": {
+      "name": "scale_vaapi=format=nv12,scale_vaapi"
+    },
+    "inputOptions": [
+      "-hwaccel vaapi",
+      "-vaapi_device /dev/dri/renderD128",
+      "-hwaccel_output_format vaapi"
+    ],
+    "outputOptions": [
+      "-b:v 5200000",
+      "-bufsize 10400000"
+    ]
+  },
+  "vaapi vendor=0x8086 decode=hw quality=driver-default vod 720p60": {
+    "scaleFilter": {
+      "name": "scale_vaapi=format=nv12,scale_vaapi"
+    },
+    "inputOptions": [
+      "-hwaccel vaapi",
+      "-vaapi_device /dev/dri/renderD128",
+      "-hwaccel_output_format vaapi"
+    ],
+    "outputOptions": [
+      "-b:v 3919999",
+      "-bufsize 7839998"
+    ]
+  },
+  "vaapi vendor=0x8086 decode=hw quality=driver-default vod 576p25": {
+    "scaleFilter": {
+      "name": "scale_vaapi=format=nv12,scale_vaapi"
+    },
+    "inputOptions": [
+      "-hwaccel vaapi",
+      "-vaapi_device /dev/dri/renderD128",
+      "-hwaccel_output_format vaapi"
+    ],
+    "outputOptions": [
+      "-b:v 1885333",
+      "-bufsize 3770666"
+    ]
+  },
+  "vaapi vendor=0x8086 decode=hw quality=driver-default live stream 0 1080p30": {
+    "scaleFilter": {
+      "name": "scale_vaapi=format=nv12,scale_vaapi"
+    },
+    "inputOptions": [
+      "-hwaccel vaapi",
+      "-vaapi_device /dev/dri/renderD128",
+      "-hwaccel_output_format vaapi"
+    ],
+    "outputOptions": [
+      "-r:v:0 30",
+      "-profile:v:0 high",
+      "-level:v:0 3.1",
+      "-g:v:0 60",
+      "-b:v:0 5200000",
+      "-bufsize 10400000"
+    ]
+  },
+  "vaapi vendor=0x8086 decode=hw quality=driver-default live stream 1 720p30": {
+    "scaleFilter": {
+      "name": "scale_vaapi=format=nv12,scale_vaapi"
+    },
+    "inputOptions": [],
+    "outputOptions": [
+      "-r:v:1 30",
+      "-profile:v:1 high",
+      "-level:v:1 3.1",
+      "-g:v:1 60",
+      "-b:v:1 2800000",
+      "-bufsize 5600000"
+    ]
+  },
+  "vaapi vendor=0x8086 decode=hw quality=driver-default live stream 2 360p30": {
+    "scaleFilter": {
+      "name": "scale_vaapi=format=nv12,scale_vaapi"
+    },
+    "inputOptions": [],
+    "outputOptions": [
+      "-r:v:2 30",
+      "-profile:v:2 high",
+      "-level:v:2 3.1",
+      "-g:v:2 60",
+      "-b:v:2 780000",
+      "-bufsize 1560000"
+    ]
+  },
+  "nvenc decode=hw quality=driver-default vod 1080p30": {
+    "scaleFilter": {
+      "name": "scale_cuda=format=nv12,scale_cuda"
+    },
+    "inputOptions": [
+      "-hwaccel cuda",
+      "-hwaccel_device 0",
+      "-hwaccel_output_format cuda"
+    ],
+    "outputOptions": [
+      "-pix_fmt:v cuda",
+      "-profile:v high",
+      "-rc:v vbr",
+      "-b:v 5200000",
+      "-maxrate:v 5200000",
+      "-bufsize 10400000"
+    ]
+  },
+  "nvenc decode=hw quality=driver-default vod 720p60": {
+    "scaleFilter": {
+      "name": "scale_cuda=format=nv12,scale_cuda"
+    },
+    "inputOptions": [
+      "-hwaccel cuda",
+      "-hwaccel_device 0",
+      "-hwaccel_output_format cuda"
+    ],
+    "outputOptions": [
+      "-pix_fmt:v cuda",
+      "-profile:v high",
+      "-rc:v vbr",
+      "-b:v 3919999",
+      "-maxrate:v 3919999",
+      "-bufsize 7839998"
+    ]
+  },
+  "nvenc decode=hw quality=driver-default vod 576p25": {
+    "scaleFilter": {
+      "name": "scale_cuda=format=nv12,scale_cuda"
+    },
+    "inputOptions": [
+      "-hwaccel cuda",
+      "-hwaccel_device 0",
+      "-hwaccel_output_format cuda"
+    ],
+    "outputOptions": [
+      "-pix_fmt:v cuda",
+      "-profile:v high",
+      "-rc:v vbr",
+      "-b:v 1885333",
+      "-maxrate:v 1885333",
+      "-bufsize 3770666"
+    ]
+  },
+  "nvenc decode=hw quality=driver-default live stream 0 1080p30": {
+    "scaleFilter": {
+      "name": "scale_cuda=format=nv12,scale_cuda"
+    },
+    "inputOptions": [
+      "-hwaccel cuda",
+      "-hwaccel_device 0",
+      "-hwaccel_output_format cuda"
+    ],
+    "outputOptions": [
+      "-r:v:0 30",
+      "-g:v:0 60",
+      "-pix_fmt:v:0 cuda",
+      "-profile:v:0 high",
+      "-rc:v:0 vbr",
+      "-b:v:0 5200000",
+      "-maxrate:v:0 5200000",
+      "-bufsize 10400000"
+    ]
+  },
+  "nvenc decode=hw quality=driver-default live stream 1 720p30": {
+    "scaleFilter": {
+      "name": "scale_cuda=format=nv12,scale_cuda"
+    },
+    "inputOptions": [],
+    "outputOptions": [
+      "-r:v:1 30",
+      "-g:v:1 60",
+      "-pix_fmt:v:1 cuda",
+      "-profile:v:1 high",
+      "-rc:v:1 vbr",
+      "-b:v:1 2800000",
+      "-maxrate:v:1 2800000",
+      "-bufsize 5600000"
+    ]
+  },
+  "nvenc decode=hw quality=driver-default live stream 2 360p30": {
+    "scaleFilter": {
+      "name": "scale_cuda=format=nv12,scale_cuda"
+    },
+    "inputOptions": [],
+    "outputOptions": [
+      "-r:v:2 30",
+      "-g:v:2 60",
+      "-pix_fmt:v:2 cuda",
+      "-profile:v:2 high",
+      "-rc:v:2 vbr",
+      "-b:v:2 780000",
+      "-maxrate:v:2 780000",
+      "-bufsize 1560000"
+    ]
+  },
+  "vaapi vendor=0x1002 decode=sw quality=quality vod 1080p30": {
+    "scaleFilter": {
+      "name": "format=nv12,hwupload,scale_vaapi"
+    },
+    "inputOptions": [
+      "-vaapi_device /dev/dri/renderD128"
+    ],
+    "outputOptions": [
+      "-quality 31",
+      "-b:v 5200000",
+      "-bufsize 10400000"
+    ]
+  },
+  "vaapi vendor=0x1002 decode=sw quality=quality vod 720p60": {
+    "scaleFilter": {
+      "name": "format=nv12,hwupload,scale_vaapi"
+    },
+    "inputOptions": [
+      "-vaapi_device /dev/dri/renderD128"
+    ],
+    "outputOptions": [
+      "-quality 31",
+      "-b:v 3919999",
+      "-bufsize 7839998"
+    ]
+  },
+  "vaapi vendor=0x1002 decode=sw quality=quality vod 576p25": {
+    "scaleFilter": {
+      "name": "format=nv12,hwupload,scale_vaapi"
+    },
+    "inputOptions": [
+      "-vaapi_device /dev/dri/renderD128"
+    ],
+    "outputOptions": [
+      "-quality 31",
+      "-b:v 1885333",
+      "-bufsize 3770666"
+    ]
+  },
+  "vaapi vendor=0x1002 decode=sw quality=quality live stream 0 1080p30": {
+    "scaleFilter": {
+      "name": "format=nv12,hwupload,scale_vaapi"
+    },
+    "inputOptions": [
+      "-vaapi_device /dev/dri/renderD128"
+    ],
+    "outputOptions": [
+      "-quality 31",
+      "-r:v:0 30",
+      "-profile:v:0 high",
+      "-level:v:0 3.1",
+      "-g:v:0 60",
+      "-b:v:0 5200000",
+      "-bufsize 10400000"
+    ]
+  },
+  "vaapi vendor=0x1002 decode=sw quality=quality live stream 1 720p30": {
+    "scaleFilter": {
+      "name": "format=nv12,hwupload,scale_vaapi"
+    },
+    "inputOptions": [],
+    "outputOptions": [
+      "-quality 31",
+      "-r:v:1 30",
+      "-profile:v:1 high",
+      "-level:v:1 3.1",
+      "-g:v:1 60",
+      "-b:v:1 2800000",
+      "-bufsize 5600000"
+    ]
+  },
+  "vaapi vendor=0x1002 decode=sw quality=quality live stream 2 360p30": {
+    "scaleFilter": {
+      "name": "format=nv12,hwupload,scale_vaapi"
+    },
+    "inputOptions": [],
+    "outputOptions": [
+      "-quality 31",
+      "-r:v:2 30",
+      "-profile:v:2 high",
+      "-level:v:2 3.1",
+      "-g:v:2 60",
+      "-b:v:2 780000",
+      "-bufsize 1560000"
+    ]
+  },
+  "vaapi vendor=0x1002 decode=sw quality=balanced vod 1080p30": {
+    "scaleFilter": {
+      "name": "format=nv12,hwupload,scale_vaapi"
+    },
+    "inputOptions": [
+      "-vaapi_device /dev/dri/renderD128"
+    ],
+    "outputOptions": [
+      "-quality 1",
+      "-b:v 5200000",
+      "-bufsize 10400000"
+    ]
+  },
+  "vaapi vendor=0x1002 decode=sw quality=balanced vod 720p60": {
+    "scaleFilter": {
+      "name": "format=nv12,hwupload,scale_vaapi"
+    },
+    "inputOptions": [
+      "-vaapi_device /dev/dri/renderD128"
+    ],
+    "outputOptions": [
+      "-quality 1",
+      "-b:v 3919999",
+      "-bufsize 7839998"
+    ]
+  },
+  "vaapi vendor=0x1002 decode=sw quality=balanced vod 576p25": {
+    "scaleFilter": {
+      "name": "format=nv12,hwupload,scale_vaapi"
+    },
+    "inputOptions": [
+      "-vaapi_device /dev/dri/renderD128"
+    ],
+    "outputOptions": [
+      "-quality 1",
+      "-b:v 1885333",
+      "-bufsize 3770666"
+    ]
+  },
+  "vaapi vendor=0x1002 decode=sw quality=balanced live stream 0 1080p30": {
+    "scaleFilter": {
+      "name": "format=nv12,hwupload,scale_vaapi"
+    },
+    "inputOptions": [
+      "-vaapi_device /dev/dri/renderD128"
+    ],
+    "outputOptions": [
+      "-quality 1",
+      "-r:v:0 30",
+      "-profile:v:0 high",
+      "-level:v:0 3.1",
+      "-g:v:0 60",
+      "-b:v:0 5200000",
+      "-bufsize 10400000"
+    ]
+  },
+  "vaapi vendor=0x1002 decode=sw quality=balanced live stream 1 720p30": {
+    "scaleFilter": {
+      "name": "format=nv12,hwupload,scale_vaapi"
+    },
+    "inputOptions": [],
+    "outputOptions": [
+      "-quality 1",
+      "-r:v:1 30",
+      "-profile:v:1 high",
+      "-level:v:1 3.1",
+      "-g:v:1 60",
+      "-b:v:1 2800000",
+      "-bufsize 5600000"
+    ]
+  },
+  "vaapi vendor=0x1002 decode=sw quality=balanced live stream 2 360p30": {
+    "scaleFilter": {
+      "name": "format=nv12,hwupload,scale_vaapi"
+    },
+    "inputOptions": [],
+    "outputOptions": [
+      "-quality 1",
+      "-r:v:2 30",
+      "-profile:v:2 high",
+      "-level:v:2 3.1",
+      "-g:v:2 60",
+      "-b:v:2 780000",
+      "-bufsize 1560000"
+    ]
+  },
+  "vaapi vendor=0x1002 decode=sw quality=speed vod 1080p30": {
+    "scaleFilter": {
+      "name": "format=nv12,hwupload,scale_vaapi"
+    },
+    "inputOptions": [
+      "-vaapi_device /dev/dri/renderD128"
+    ],
+    "outputOptions": [
+      "-quality 0",
+      "-b:v 5200000",
+      "-bufsize 10400000"
+    ]
+  },
+  "vaapi vendor=0x1002 decode=sw quality=speed vod 720p60": {
+    "scaleFilter": {
+      "name": "format=nv12,hwupload,scale_vaapi"
+    },
+    "inputOptions": [
+      "-vaapi_device /dev/dri/renderD128"
+    ],
+    "outputOptions": [
+      "-quality 0",
+      "-b:v 3919999",
+      "-bufsize 7839998"
+    ]
+  },
+  "vaapi vendor=0x1002 decode=sw quality=speed vod 576p25": {
+    "scaleFilter": {
+      "name": "format=nv12,hwupload,scale_vaapi"
+    },
+    "inputOptions": [
+      "-vaapi_device /dev/dri/renderD128"
+    ],
+    "outputOptions": [
+      "-quality 0",
+      "-b:v 1885333",
+      "-bufsize 3770666"
+    ]
+  },
+  "vaapi vendor=0x1002 decode=sw quality=speed live stream 0 1080p30": {
+    "scaleFilter": {
+      "name": "format=nv12,hwupload,scale_vaapi"
+    },
+    "inputOptions": [
+      "-vaapi_device /dev/dri/renderD128"
+    ],
+    "outputOptions": [
+      "-quality 0",
+      "-r:v:0 30",
+      "-profile:v:0 high",
+      "-level:v:0 3.1",
+      "-g:v:0 60",
+      "-b:v:0 5200000",
+      "-bufsize 10400000"
+    ]
+  },
+  "vaapi vendor=0x1002 decode=sw quality=speed live stream 1 720p30": {
+    "scaleFilter": {
+      "name": "format=nv12,hwupload,scale_vaapi"
+    },
+    "inputOptions": [],
+    "outputOptions": [
+      "-quality 0",
+      "-r:v:1 30",
+      "-profile:v:1 high",
+      "-level:v:1 3.1",
+      "-g:v:1 60",
+      "-b:v:1 2800000",
+      "-bufsize 5600000"
+    ]
+  },
+  "vaapi vendor=0x1002 decode=sw quality=speed live stream 2 360p30": {
+    "scaleFilter": {
+      "name": "format=nv12,hwupload,scale_vaapi"
+    },
+    "inputOptions": [],
+    "outputOptions": [
+      "-quality 0",
+      "-r:v:2 30",
+      "-profile:v:2 high",
+      "-level:v:2 3.1",
+      "-g:v:2 60",
+      "-b:v:2 780000",
+      "-bufsize 1560000"
+    ]
+  },
+  "vaapi vendor=0x1002 decode=sw quality=driver-default vod 1080p30": {
+    "scaleFilter": {
+      "name": "format=nv12,hwupload,scale_vaapi"
+    },
+    "inputOptions": [
+      "-vaapi_device /dev/dri/renderD128"
+    ],
+    "outputOptions": [
+      "-b:v 5200000",
+      "-bufsize 10400000"
+    ]
+  },
+  "vaapi vendor=0x1002 decode=sw quality=driver-default vod 720p60": {
+    "scaleFilter": {
+      "name": "format=nv12,hwupload,scale_vaapi"
+    },
+    "inputOptions": [
+      "-vaapi_device /dev/dri/renderD128"
+    ],
+    "outputOptions": [
+      "-b:v 3919999",
+      "-bufsize 7839998"
+    ]
+  },
+  "vaapi vendor=0x1002 decode=sw quality=driver-default vod 576p25": {
+    "scaleFilter": {
+      "name": "format=nv12,hwupload,scale_vaapi"
+    },
+    "inputOptions": [
+      "-vaapi_device /dev/dri/renderD128"
+    ],
+    "outputOptions": [
+      "-b:v 1885333",
+      "-bufsize 3770666"
+    ]
+  },
+  "vaapi vendor=0x1002 decode=sw quality=driver-default live stream 0 1080p30": {
+    "scaleFilter": {
+      "name": "format=nv12,hwupload,scale_vaapi"
+    },
+    "inputOptions": [
+      "-vaapi_device /dev/dri/renderD128"
+    ],
+    "outputOptions": [
+      "-r:v:0 30",
+      "-profile:v:0 high",
+      "-level:v:0 3.1",
+      "-g:v:0 60",
+      "-b:v:0 5200000",
+      "-bufsize 10400000"
+    ]
+  },
+  "vaapi vendor=0x1002 decode=sw quality=driver-default live stream 1 720p30": {
+    "scaleFilter": {
+      "name": "format=nv12,hwupload,scale_vaapi"
+    },
+    "inputOptions": [],
+    "outputOptions": [
+      "-r:v:1 30",
+      "-profile:v:1 high",
+      "-level:v:1 3.1",
+      "-g:v:1 60",
+      "-b:v:1 2800000",
+      "-bufsize 5600000"
+    ]
+  },
+  "vaapi vendor=0x1002 decode=sw quality=driver-default live stream 2 360p30": {
+    "scaleFilter": {
+      "name": "format=nv12,hwupload,scale_vaapi"
+    },
+    "inputOptions": [],
+    "outputOptions": [
+      "-r:v:2 30",
+      "-profile:v:2 high",
+      "-level:v:2 3.1",
+      "-g:v:2 60",
+      "-b:v:2 780000",
+      "-bufsize 1560000"
+    ]
+  },
+  "vaapi vendor=0x1002 decode=hw quality=quality vod 1080p30": {
+    "scaleFilter": {
+      "name": "scale_vaapi=format=nv12,scale_vaapi"
+    },
+    "inputOptions": [
+      "-hwaccel vaapi",
+      "-vaapi_device /dev/dri/renderD128",
+      "-hwaccel_output_format vaapi"
+    ],
+    "outputOptions": [
+      "-quality 31",
+      "-b:v 5200000",
+      "-bufsize 10400000"
+    ]
+  },
+  "vaapi vendor=0x1002 decode=hw quality=quality vod 720p60": {
+    "scaleFilter": {
+      "name": "scale_vaapi=format=nv12,scale_vaapi"
+    },
+    "inputOptions": [
+      "-hwaccel vaapi",
+      "-vaapi_device /dev/dri/renderD128",
+      "-hwaccel_output_format vaapi"
+    ],
+    "outputOptions": [
+      "-quality 31",
+      "-b:v 3919999",
+      "-bufsize 7839998"
+    ]
+  },
+  "vaapi vendor=0x1002 decode=hw quality=quality vod 576p25": {
+    "scaleFilter": {
+      "name": "scale_vaapi=format=nv12,scale_vaapi"
+    },
+    "inputOptions": [
+      "-hwaccel vaapi",
+      "-vaapi_device /dev/dri/renderD128",
+      "-hwaccel_output_format vaapi"
+    ],
+    "outputOptions": [
+      "-quality 31",
+      "-b:v 1885333",
+      "-bufsize 3770666"
+    ]
+  },
+  "vaapi vendor=0x1002 decode=hw quality=quality live stream 0 1080p30": {
+    "scaleFilter": {
+      "name": "scale_vaapi=format=nv12,scale_vaapi"
+    },
+    "inputOptions": [
+      "-hwaccel vaapi",
+      "-vaapi_device /dev/dri/renderD128",
+      "-hwaccel_output_format vaapi"
+    ],
+    "outputOptions": [
+      "-quality 31",
+      "-r:v:0 30",
+      "-profile:v:0 high",
+      "-level:v:0 3.1",
+      "-g:v:0 60",
+      "-b:v:0 5200000",
+      "-bufsize 10400000"
+    ]
+  },
+  "vaapi vendor=0x1002 decode=hw quality=quality live stream 1 720p30": {
+    "scaleFilter": {
+      "name": "scale_vaapi=format=nv12,scale_vaapi"
+    },
+    "inputOptions": [],
+    "outputOptions": [
+      "-quality 31",
+      "-r:v:1 30",
+      "-profile:v:1 high",
+      "-level:v:1 3.1",
+      "-g:v:1 60",
+      "-b:v:1 2800000",
+      "-bufsize 5600000"
+    ]
+  },
+  "vaapi vendor=0x1002 decode=hw quality=quality live stream 2 360p30": {
+    "scaleFilter": {
+      "name": "scale_vaapi=format=nv12,scale_vaapi"
+    },
+    "inputOptions": [],
+    "outputOptions": [
+      "-quality 31",
+      "-r:v:2 30",
+      "-profile:v:2 high",
+      "-level:v:2 3.1",
+      "-g:v:2 60",
+      "-b:v:2 780000",
+      "-bufsize 1560000"
+    ]
+  },
+  "vaapi vendor=0x1002 decode=hw quality=balanced vod 1080p30": {
+    "scaleFilter": {
+      "name": "scale_vaapi=format=nv12,scale_vaapi"
+    },
+    "inputOptions": [
+      "-hwaccel vaapi",
+      "-vaapi_device /dev/dri/renderD128",
+      "-hwaccel_output_format vaapi"
+    ],
+    "outputOptions": [
+      "-quality 1",
+      "-b:v 5200000",
+      "-bufsize 10400000"
+    ]
+  },
+  "vaapi vendor=0x1002 decode=hw quality=balanced vod 720p60": {
+    "scaleFilter": {
+      "name": "scale_vaapi=format=nv12,scale_vaapi"
+    },
+    "inputOptions": [
+      "-hwaccel vaapi",
+      "-vaapi_device /dev/dri/renderD128",
+      "-hwaccel_output_format vaapi"
+    ],
+    "outputOptions": [
+      "-quality 1",
+      "-b:v 3919999",
+      "-bufsize 7839998"
+    ]
+  },
+  "vaapi vendor=0x1002 decode=hw quality=balanced vod 576p25": {
+    "scaleFilter": {
+      "name": "scale_vaapi=format=nv12,scale_vaapi"
+    },
+    "inputOptions": [
+      "-hwaccel vaapi",
+      "-vaapi_device /dev/dri/renderD128",
+      "-hwaccel_output_format vaapi"
+    ],
+    "outputOptions": [
+      "-quality 1",
+      "-b:v 1885333",
+      "-bufsize 3770666"
+    ]
+  },
+  "vaapi vendor=0x1002 decode=hw quality=balanced live stream 0 1080p30": {
+    "scaleFilter": {
+      "name": "scale_vaapi=format=nv12,scale_vaapi"
+    },
+    "inputOptions": [
+      "-hwaccel vaapi",
+      "-vaapi_device /dev/dri/renderD128",
+      "-hwaccel_output_format vaapi"
+    ],
+    "outputOptions": [
+      "-quality 1",
+      "-r:v:0 30",
+      "-profile:v:0 high",
+      "-level:v:0 3.1",
+      "-g:v:0 60",
+      "-b:v:0 5200000",
+      "-bufsize 10400000"
+    ]
+  },
+  "vaapi vendor=0x1002 decode=hw quality=balanced live stream 1 720p30": {
+    "scaleFilter": {
+      "name": "scale_vaapi=format=nv12,scale_vaapi"
+    },
+    "inputOptions": [],
+    "outputOptions": [
+      "-quality 1",
+      "-r:v:1 30",
+      "-profile:v:1 high",
+      "-level:v:1 3.1",
+      "-g:v:1 60",
+      "-b:v:1 2800000",
+      "-bufsize 5600000"
+    ]
+  },
+  "vaapi vendor=0x1002 decode=hw quality=balanced live stream 2 360p30": {
+    "scaleFilter": {
+      "name": "scale_vaapi=format=nv12,scale_vaapi"
+    },
+    "inputOptions": [],
+    "outputOptions": [
+      "-quality 1",
+      "-r:v:2 30",
+      "-profile:v:2 high",
+      "-level:v:2 3.1",
+      "-g:v:2 60",
+      "-b:v:2 780000",
+      "-bufsize 1560000"
+    ]
+  },
+  "vaapi vendor=0x1002 decode=hw quality=speed vod 1080p30": {
+    "scaleFilter": {
+      "name": "scale_vaapi=format=nv12,scale_vaapi"
+    },
+    "inputOptions": [
+      "-hwaccel vaapi",
+      "-vaapi_device /dev/dri/renderD128",
+      "-hwaccel_output_format vaapi"
+    ],
+    "outputOptions": [
+      "-quality 0",
+      "-b:v 5200000",
+      "-bufsize 10400000"
+    ]
+  },
+  "vaapi vendor=0x1002 decode=hw quality=speed vod 720p60": {
+    "scaleFilter": {
+      "name": "scale_vaapi=format=nv12,scale_vaapi"
+    },
+    "inputOptions": [
+      "-hwaccel vaapi",
+      "-vaapi_device /dev/dri/renderD128",
+      "-hwaccel_output_format vaapi"
+    ],
+    "outputOptions": [
+      "-quality 0",
+      "-b:v 3919999",
+      "-bufsize 7839998"
+    ]
+  },
+  "vaapi vendor=0x1002 decode=hw quality=speed vod 576p25": {
+    "scaleFilter": {
+      "name": "scale_vaapi=format=nv12,scale_vaapi"
+    },
+    "inputOptions": [
+      "-hwaccel vaapi",
+      "-vaapi_device /dev/dri/renderD128",
+      "-hwaccel_output_format vaapi"
+    ],
+    "outputOptions": [
+      "-quality 0",
+      "-b:v 1885333",
+      "-bufsize 3770666"
+    ]
+  },
+  "vaapi vendor=0x1002 decode=hw quality=speed live stream 0 1080p30": {
+    "scaleFilter": {
+      "name": "scale_vaapi=format=nv12,scale_vaapi"
+    },
+    "inputOptions": [
+      "-hwaccel vaapi",
+      "-vaapi_device /dev/dri/renderD128",
+      "-hwaccel_output_format vaapi"
+    ],
+    "outputOptions": [
+      "-quality 0",
+      "-r:v:0 30",
+      "-profile:v:0 high",
+      "-level:v:0 3.1",
+      "-g:v:0 60",
+      "-b:v:0 5200000",
+      "-bufsize 10400000"
+    ]
+  },
+  "vaapi vendor=0x1002 decode=hw quality=speed live stream 1 720p30": {
+    "scaleFilter": {
+      "name": "scale_vaapi=format=nv12,scale_vaapi"
+    },
+    "inputOptions": [],
+    "outputOptions": [
+      "-quality 0",
+      "-r:v:1 30",
+      "-profile:v:1 high",
+      "-level:v:1 3.1",
+      "-g:v:1 60",
+      "-b:v:1 2800000",
+      "-bufsize 5600000"
+    ]
+  },
+  "vaapi vendor=0x1002 decode=hw quality=speed live stream 2 360p30": {
+    "scaleFilter": {
+      "name": "scale_vaapi=format=nv12,scale_vaapi"
+    },
+    "inputOptions": [],
+    "outputOptions": [
+      "-quality 0",
+      "-r:v:2 30",
+      "-profile:v:2 high",
+      "-level:v:2 3.1",
+      "-g:v:2 60",
+      "-b:v:2 780000",
+      "-bufsize 1560000"
+    ]
+  },
+  "vaapi vendor=0x1002 decode=hw quality=driver-default vod 1080p30": {
+    "scaleFilter": {
+      "name": "scale_vaapi=format=nv12,scale_vaapi"
+    },
+    "inputOptions": [
+      "-hwaccel vaapi",
+      "-vaapi_device /dev/dri/renderD128",
+      "-hwaccel_output_format vaapi"
+    ],
+    "outputOptions": [
+      "-b:v 5200000",
+      "-bufsize 10400000"
+    ]
+  },
+  "vaapi vendor=0x1002 decode=hw quality=driver-default vod 720p60": {
+    "scaleFilter": {
+      "name": "scale_vaapi=format=nv12,scale_vaapi"
+    },
+    "inputOptions": [
+      "-hwaccel vaapi",
+      "-vaapi_device /dev/dri/renderD128",
+      "-hwaccel_output_format vaapi"
+    ],
+    "outputOptions": [
+      "-b:v 3919999",
+      "-bufsize 7839998"
+    ]
+  },
+  "vaapi vendor=0x1002 decode=hw quality=driver-default vod 576p25": {
+    "scaleFilter": {
+      "name": "scale_vaapi=format=nv12,scale_vaapi"
+    },
+    "inputOptions": [
+      "-hwaccel vaapi",
+      "-vaapi_device /dev/dri/renderD128",
+      "-hwaccel_output_format vaapi"
+    ],
+    "outputOptions": [
+      "-b:v 1885333",
+      "-bufsize 3770666"
+    ]
+  },
+  "vaapi vendor=0x1002 decode=hw quality=driver-default live stream 0 1080p30": {
+    "scaleFilter": {
+      "name": "scale_vaapi=format=nv12,scale_vaapi"
+    },
+    "inputOptions": [
+      "-hwaccel vaapi",
+      "-vaapi_device /dev/dri/renderD128",
+      "-hwaccel_output_format vaapi"
+    ],
+    "outputOptions": [
+      "-r:v:0 30",
+      "-profile:v:0 high",
+      "-level:v:0 3.1",
+      "-g:v:0 60",
+      "-b:v:0 5200000",
+      "-bufsize 10400000"
+    ]
+  },
+  "vaapi vendor=0x1002 decode=hw quality=driver-default live stream 1 720p30": {
+    "scaleFilter": {
+      "name": "scale_vaapi=format=nv12,scale_vaapi"
+    },
+    "inputOptions": [],
+    "outputOptions": [
+      "-r:v:1 30",
+      "-profile:v:1 high",
+      "-level:v:1 3.1",
+      "-g:v:1 60",
+      "-b:v:1 2800000",
+      "-bufsize 5600000"
+    ]
+  },
+  "vaapi vendor=0x1002 decode=hw quality=driver-default live stream 2 360p30": {
+    "scaleFilter": {
+      "name": "scale_vaapi=format=nv12,scale_vaapi"
+    },
+    "inputOptions": [],
+    "outputOptions": [
+      "-r:v:2 30",
+      "-profile:v:2 high",
+      "-level:v:2 3.1",
+      "-g:v:2 60",
+      "-b:v:2 780000",
+      "-bufsize 1560000"
+    ]
+  },
+  "vaapi vendor=unknown decode=sw quality=quality vod 1080p30": {
+    "scaleFilter": {
+      "name": "format=nv12,hwupload,scale_vaapi"
+    },
+    "inputOptions": [
+      "-vaapi_device /dev/dri/renderD128"
+    ],
+    "outputOptions": [
+      "-b:v 5200000",
+      "-bufsize 10400000"
+    ]
+  },
+  "vaapi vendor=unknown decode=sw quality=quality vod 720p60": {
+    "scaleFilter": {
+      "name": "format=nv12,hwupload,scale_vaapi"
+    },
+    "inputOptions": [
+      "-vaapi_device /dev/dri/renderD128"
+    ],
+    "outputOptions": [
+      "-b:v 3919999",
+      "-bufsize 7839998"
+    ]
+  },
+  "vaapi vendor=unknown decode=sw quality=quality vod 576p25": {
+    "scaleFilter": {
+      "name": "format=nv12,hwupload,scale_vaapi"
+    },
+    "inputOptions": [
+      "-vaapi_device /dev/dri/renderD128"
+    ],
+    "outputOptions": [
+      "-b:v 1885333",
+      "-bufsize 3770666"
+    ]
+  },
+  "vaapi vendor=unknown decode=sw quality=quality live stream 0 1080p30": {
+    "scaleFilter": {
+      "name": "format=nv12,hwupload,scale_vaapi"
+    },
+    "inputOptions": [
+      "-vaapi_device /dev/dri/renderD128"
+    ],
+    "outputOptions": [
+      "-r:v:0 30",
+      "-profile:v:0 high",
+      "-level:v:0 3.1",
+      "-g:v:0 60",
+      "-b:v:0 5200000",
+      "-bufsize 10400000"
+    ]
+  },
+  "vaapi vendor=unknown decode=sw quality=quality live stream 1 720p30": {
+    "scaleFilter": {
+      "name": "format=nv12,hwupload,scale_vaapi"
+    },
+    "inputOptions": [],
+    "outputOptions": [
+      "-r:v:1 30",
+      "-profile:v:1 high",
+      "-level:v:1 3.1",
+      "-g:v:1 60",
+      "-b:v:1 2800000",
+      "-bufsize 5600000"
+    ]
+  },
+  "vaapi vendor=unknown decode=sw quality=quality live stream 2 360p30": {
+    "scaleFilter": {
+      "name": "format=nv12,hwupload,scale_vaapi"
+    },
+    "inputOptions": [],
+    "outputOptions": [
+      "-r:v:2 30",
+      "-profile:v:2 high",
+      "-level:v:2 3.1",
+      "-g:v:2 60",
+      "-b:v:2 780000",
+      "-bufsize 1560000"
+    ]
+  },
+  "vaapi vendor=unknown decode=sw quality=balanced vod 1080p30": {
+    "scaleFilter": {
+      "name": "format=nv12,hwupload,scale_vaapi"
+    },
+    "inputOptions": [
+      "-vaapi_device /dev/dri/renderD128"
+    ],
+    "outputOptions": [
+      "-b:v 5200000",
+      "-bufsize 10400000"
+    ]
+  },
+  "vaapi vendor=unknown decode=sw quality=balanced vod 720p60": {
+    "scaleFilter": {
+      "name": "format=nv12,hwupload,scale_vaapi"
+    },
+    "inputOptions": [
+      "-vaapi_device /dev/dri/renderD128"
+    ],
+    "outputOptions": [
+      "-b:v 3919999",
+      "-bufsize 7839998"
+    ]
+  },
+  "vaapi vendor=unknown decode=sw quality=balanced vod 576p25": {
+    "scaleFilter": {
+      "name": "format=nv12,hwupload,scale_vaapi"
+    },
+    "inputOptions": [
+      "-vaapi_device /dev/dri/renderD128"
+    ],
+    "outputOptions": [
+      "-b:v 1885333",
+      "-bufsize 3770666"
+    ]
+  },
+  "vaapi vendor=unknown decode=sw quality=balanced live stream 0 1080p30": {
+    "scaleFilter": {
+      "name": "format=nv12,hwupload,scale_vaapi"
+    },
+    "inputOptions": [
+      "-vaapi_device /dev/dri/renderD128"
+    ],
+    "outputOptions": [
+      "-r:v:0 30",
+      "-profile:v:0 high",
+      "-level:v:0 3.1",
+      "-g:v:0 60",
+      "-b:v:0 5200000",
+      "-bufsize 10400000"
+    ]
+  },
+  "vaapi vendor=unknown decode=sw quality=balanced live stream 1 720p30": {
+    "scaleFilter": {
+      "name": "format=nv12,hwupload,scale_vaapi"
+    },
+    "inputOptions": [],
+    "outputOptions": [
+      "-r:v:1 30",
+      "-profile:v:1 high",
+      "-level:v:1 3.1",
+      "-g:v:1 60",
+      "-b:v:1 2800000",
+      "-bufsize 5600000"
+    ]
+  },
+  "vaapi vendor=unknown decode=sw quality=balanced live stream 2 360p30": {
+    "scaleFilter": {
+      "name": "format=nv12,hwupload,scale_vaapi"
+    },
+    "inputOptions": [],
+    "outputOptions": [
+      "-r:v:2 30",
+      "-profile:v:2 high",
+      "-level:v:2 3.1",
+      "-g:v:2 60",
+      "-b:v:2 780000",
+      "-bufsize 1560000"
+    ]
+  },
+  "vaapi vendor=unknown decode=sw quality=speed vod 1080p30": {
+    "scaleFilter": {
+      "name": "format=nv12,hwupload,scale_vaapi"
+    },
+    "inputOptions": [
+      "-vaapi_device /dev/dri/renderD128"
+    ],
+    "outputOptions": [
+      "-b:v 5200000",
+      "-bufsize 10400000"
+    ]
+  },
+  "vaapi vendor=unknown decode=sw quality=speed vod 720p60": {
+    "scaleFilter": {
+      "name": "format=nv12,hwupload,scale_vaapi"
+    },
+    "inputOptions": [
+      "-vaapi_device /dev/dri/renderD128"
+    ],
+    "outputOptions": [
+      "-b:v 3919999",
+      "-bufsize 7839998"
+    ]
+  },
+  "vaapi vendor=unknown decode=sw quality=speed vod 576p25": {
+    "scaleFilter": {
+      "name": "format=nv12,hwupload,scale_vaapi"
+    },
+    "inputOptions": [
+      "-vaapi_device /dev/dri/renderD128"
+    ],
+    "outputOptions": [
+      "-b:v 1885333",
+      "-bufsize 3770666"
+    ]
+  },
+  "vaapi vendor=unknown decode=sw quality=speed live stream 0 1080p30": {
+    "scaleFilter": {
+      "name": "format=nv12,hwupload,scale_vaapi"
+    },
+    "inputOptions": [
+      "-vaapi_device /dev/dri/renderD128"
+    ],
+    "outputOptions": [
+      "-r:v:0 30",
+      "-profile:v:0 high",
+      "-level:v:0 3.1",
+      "-g:v:0 60",
+      "-b:v:0 5200000",
+      "-bufsize 10400000"
+    ]
+  },
+  "vaapi vendor=unknown decode=sw quality=speed live stream 1 720p30": {
+    "scaleFilter": {
+      "name": "format=nv12,hwupload,scale_vaapi"
+    },
+    "inputOptions": [],
+    "outputOptions": [
+      "-r:v:1 30",
+      "-profile:v:1 high",
+      "-level:v:1 3.1",
+      "-g:v:1 60",
+      "-b:v:1 2800000",
+      "-bufsize 5600000"
+    ]
+  },
+  "vaapi vendor=unknown decode=sw quality=speed live stream 2 360p30": {
+    "scaleFilter": {
+      "name": "format=nv12,hwupload,scale_vaapi"
+    },
+    "inputOptions": [],
+    "outputOptions": [
+      "-r:v:2 30",
+      "-profile:v:2 high",
+      "-level:v:2 3.1",
+      "-g:v:2 60",
+      "-b:v:2 780000",
+      "-bufsize 1560000"
+    ]
+  },
+  "vaapi vendor=unknown decode=sw quality=driver-default vod 1080p30": {
+    "scaleFilter": {
+      "name": "format=nv12,hwupload,scale_vaapi"
+    },
+    "inputOptions": [
+      "-vaapi_device /dev/dri/renderD128"
+    ],
+    "outputOptions": [
+      "-b:v 5200000",
+      "-bufsize 10400000"
+    ]
+  },
+  "vaapi vendor=unknown decode=sw quality=driver-default vod 720p60": {
+    "scaleFilter": {
+      "name": "format=nv12,hwupload,scale_vaapi"
+    },
+    "inputOptions": [
+      "-vaapi_device /dev/dri/renderD128"
+    ],
+    "outputOptions": [
+      "-b:v 3919999",
+      "-bufsize 7839998"
+    ]
+  },
+  "vaapi vendor=unknown decode=sw quality=driver-default vod 576p25": {
+    "scaleFilter": {
+      "name": "format=nv12,hwupload,scale_vaapi"
+    },
+    "inputOptions": [
+      "-vaapi_device /dev/dri/renderD128"
+    ],
+    "outputOptions": [
+      "-b:v 1885333",
+      "-bufsize 3770666"
+    ]
+  },
+  "vaapi vendor=unknown decode=sw quality=driver-default live stream 0 1080p30": {
+    "scaleFilter": {
+      "name": "format=nv12,hwupload,scale_vaapi"
+    },
+    "inputOptions": [
+      "-vaapi_device /dev/dri/renderD128"
+    ],
+    "outputOptions": [
+      "-r:v:0 30",
+      "-profile:v:0 high",
+      "-level:v:0 3.1",
+      "-g:v:0 60",
+      "-b:v:0 5200000",
+      "-bufsize 10400000"
+    ]
+  },
+  "vaapi vendor=unknown decode=sw quality=driver-default live stream 1 720p30": {
+    "scaleFilter": {
+      "name": "format=nv12,hwupload,scale_vaapi"
+    },
+    "inputOptions": [],
+    "outputOptions": [
+      "-r:v:1 30",
+      "-profile:v:1 high",
+      "-level:v:1 3.1",
+      "-g:v:1 60",
+      "-b:v:1 2800000",
+      "-bufsize 5600000"
+    ]
+  },
+  "vaapi vendor=unknown decode=sw quality=driver-default live stream 2 360p30": {
+    "scaleFilter": {
+      "name": "format=nv12,hwupload,scale_vaapi"
+    },
+    "inputOptions": [],
+    "outputOptions": [
+      "-r:v:2 30",
+      "-profile:v:2 high",
+      "-level:v:2 3.1",
+      "-g:v:2 60",
+      "-b:v:2 780000",
+      "-bufsize 1560000"
+    ]
+  },
+  "vaapi vendor=unknown decode=hw quality=quality vod 1080p30": {
+    "scaleFilter": {
+      "name": "scale_vaapi=format=nv12,scale_vaapi"
+    },
+    "inputOptions": [
+      "-hwaccel vaapi",
+      "-vaapi_device /dev/dri/renderD128",
+      "-hwaccel_output_format vaapi"
+    ],
+    "outputOptions": [
+      "-b:v 5200000",
+      "-bufsize 10400000"
+    ]
+  },
+  "vaapi vendor=unknown decode=hw quality=quality vod 720p60": {
+    "scaleFilter": {
+      "name": "scale_vaapi=format=nv12,scale_vaapi"
+    },
+    "inputOptions": [
+      "-hwaccel vaapi",
+      "-vaapi_device /dev/dri/renderD128",
+      "-hwaccel_output_format vaapi"
+    ],
+    "outputOptions": [
+      "-b:v 3919999",
+      "-bufsize 7839998"
+    ]
+  },
+  "vaapi vendor=unknown decode=hw quality=quality vod 576p25": {
+    "scaleFilter": {
+      "name": "scale_vaapi=format=nv12,scale_vaapi"
+    },
+    "inputOptions": [
+      "-hwaccel vaapi",
+      "-vaapi_device /dev/dri/renderD128",
+      "-hwaccel_output_format vaapi"
+    ],
+    "outputOptions": [
+      "-b:v 1885333",
+      "-bufsize 3770666"
+    ]
+  },
+  "vaapi vendor=unknown decode=hw quality=quality live stream 0 1080p30": {
+    "scaleFilter": {
+      "name": "scale_vaapi=format=nv12,scale_vaapi"
+    },
+    "inputOptions": [
+      "-hwaccel vaapi",
+      "-vaapi_device /dev/dri/renderD128",
+      "-hwaccel_output_format vaapi"
+    ],
+    "outputOptions": [
+      "-r:v:0 30",
+      "-profile:v:0 high",
+      "-level:v:0 3.1",
+      "-g:v:0 60",
+      "-b:v:0 5200000",
+      "-bufsize 10400000"
+    ]
+  },
+  "vaapi vendor=unknown decode=hw quality=quality live stream 1 720p30": {
+    "scaleFilter": {
+      "name": "scale_vaapi=format=nv12,scale_vaapi"
+    },
+    "inputOptions": [],
+    "outputOptions": [
+      "-r:v:1 30",
+      "-profile:v:1 high",
+      "-level:v:1 3.1",
+      "-g:v:1 60",
+      "-b:v:1 2800000",
+      "-bufsize 5600000"
+    ]
+  },
+  "vaapi vendor=unknown decode=hw quality=quality live stream 2 360p30": {
+    "scaleFilter": {
+      "name": "scale_vaapi=format=nv12,scale_vaapi"
+    },
+    "inputOptions": [],
+    "outputOptions": [
+      "-r:v:2 30",
+      "-profile:v:2 high",
+      "-level:v:2 3.1",
+      "-g:v:2 60",
+      "-b:v:2 780000",
+      "-bufsize 1560000"
+    ]
+  },
+  "vaapi vendor=unknown decode=hw quality=balanced vod 1080p30": {
+    "scaleFilter": {
+      "name": "scale_vaapi=format=nv12,scale_vaapi"
+    },
+    "inputOptions": [
+      "-hwaccel vaapi",
+      "-vaapi_device /dev/dri/renderD128",
+      "-hwaccel_output_format vaapi"
+    ],
+    "outputOptions": [
+      "-b:v 5200000",
+      "-bufsize 10400000"
+    ]
+  },
+  "vaapi vendor=unknown decode=hw quality=balanced vod 720p60": {
+    "scaleFilter": {
+      "name": "scale_vaapi=format=nv12,scale_vaapi"
+    },
+    "inputOptions": [
+      "-hwaccel vaapi",
+      "-vaapi_device /dev/dri/renderD128",
+      "-hwaccel_output_format vaapi"
+    ],
+    "outputOptions": [
+      "-b:v 3919999",
+      "-bufsize 7839998"
+    ]
+  },
+  "vaapi vendor=unknown decode=hw quality=balanced vod 576p25": {
+    "scaleFilter": {
+      "name": "scale_vaapi=format=nv12,scale_vaapi"
+    },
+    "inputOptions": [
+      "-hwaccel vaapi",
+      "-vaapi_device /dev/dri/renderD128",
+      "-hwaccel_output_format vaapi"
+    ],
+    "outputOptions": [
+      "-b:v 1885333",
+      "-bufsize 3770666"
+    ]
+  },
+  "vaapi vendor=unknown decode=hw quality=balanced live stream 0 1080p30": {
+    "scaleFilter": {
+      "name": "scale_vaapi=format=nv12,scale_vaapi"
+    },
+    "inputOptions": [
+      "-hwaccel vaapi",
+      "-vaapi_device /dev/dri/renderD128",
+      "-hwaccel_output_format vaapi"
+    ],
+    "outputOptions": [
+      "-r:v:0 30",
+      "-profile:v:0 high",
+      "-level:v:0 3.1",
+      "-g:v:0 60",
+      "-b:v:0 5200000",
+      "-bufsize 10400000"
+    ]
+  },
+  "vaapi vendor=unknown decode=hw quality=balanced live stream 1 720p30": {
+    "scaleFilter": {
+      "name": "scale_vaapi=format=nv12,scale_vaapi"
+    },
+    "inputOptions": [],
+    "outputOptions": [
+      "-r:v:1 30",
+      "-profile:v:1 high",
+      "-level:v:1 3.1",
+      "-g:v:1 60",
+      "-b:v:1 2800000",
+      "-bufsize 5600000"
+    ]
+  },
+  "vaapi vendor=unknown decode=hw quality=balanced live stream 2 360p30": {
+    "scaleFilter": {
+      "name": "scale_vaapi=format=nv12,scale_vaapi"
+    },
+    "inputOptions": [],
+    "outputOptions": [
+      "-r:v:2 30",
+      "-profile:v:2 high",
+      "-level:v:2 3.1",
+      "-g:v:2 60",
+      "-b:v:2 780000",
+      "-bufsize 1560000"
+    ]
+  },
+  "vaapi vendor=unknown decode=hw quality=speed vod 1080p30": {
+    "scaleFilter": {
+      "name": "scale_vaapi=format=nv12,scale_vaapi"
+    },
+    "inputOptions": [
+      "-hwaccel vaapi",
+      "-vaapi_device /dev/dri/renderD128",
+      "-hwaccel_output_format vaapi"
+    ],
+    "outputOptions": [
+      "-b:v 5200000",
+      "-bufsize 10400000"
+    ]
+  },
+  "vaapi vendor=unknown decode=hw quality=speed vod 720p60": {
+    "scaleFilter": {
+      "name": "scale_vaapi=format=nv12,scale_vaapi"
+    },
+    "inputOptions": [
+      "-hwaccel vaapi",
+      "-vaapi_device /dev/dri/renderD128",
+      "-hwaccel_output_format vaapi"
+    ],
+    "outputOptions": [
+      "-b:v 3919999",
+      "-bufsize 7839998"
+    ]
+  },
+  "vaapi vendor=unknown decode=hw quality=speed vod 576p25": {
+    "scaleFilter": {
+      "name": "scale_vaapi=format=nv12,scale_vaapi"
+    },
+    "inputOptions": [
+      "-hwaccel vaapi",
+      "-vaapi_device /dev/dri/renderD128",
+      "-hwaccel_output_format vaapi"
+    ],
+    "outputOptions": [
+      "-b:v 1885333",
+      "-bufsize 3770666"
+    ]
+  },
+  "vaapi vendor=unknown decode=hw quality=speed live stream 0 1080p30": {
+    "scaleFilter": {
+      "name": "scale_vaapi=format=nv12,scale_vaapi"
+    },
+    "inputOptions": [
+      "-hwaccel vaapi",
+      "-vaapi_device /dev/dri/renderD128",
+      "-hwaccel_output_format vaapi"
+    ],
+    "outputOptions": [
+      "-r:v:0 30",
+      "-profile:v:0 high",
+      "-level:v:0 3.1",
+      "-g:v:0 60",
+      "-b:v:0 5200000",
+      "-bufsize 10400000"
+    ]
+  },
+  "vaapi vendor=unknown decode=hw quality=speed live stream 1 720p30": {
+    "scaleFilter": {
+      "name": "scale_vaapi=format=nv12,scale_vaapi"
+    },
+    "inputOptions": [],
+    "outputOptions": [
+      "-r:v:1 30",
+      "-profile:v:1 high",
+      "-level:v:1 3.1",
+      "-g:v:1 60",
+      "-b:v:1 2800000",
+      "-bufsize 5600000"
+    ]
+  },
+  "vaapi vendor=unknown decode=hw quality=speed live stream 2 360p30": {
+    "scaleFilter": {
+      "name": "scale_vaapi=format=nv12,scale_vaapi"
+    },
+    "inputOptions": [],
+    "outputOptions": [
+      "-r:v:2 30",
+      "-profile:v:2 high",
+      "-level:v:2 3.1",
+      "-g:v:2 60",
+      "-b:v:2 780000",
+      "-bufsize 1560000"
+    ]
+  },
+  "vaapi vendor=unknown decode=hw quality=driver-default vod 1080p30": {
+    "scaleFilter": {
+      "name": "scale_vaapi=format=nv12,scale_vaapi"
+    },
+    "inputOptions": [
+      "-hwaccel vaapi",
+      "-vaapi_device /dev/dri/renderD128",
+      "-hwaccel_output_format vaapi"
+    ],
+    "outputOptions": [
+      "-b:v 5200000",
+      "-bufsize 10400000"
+    ]
+  },
+  "vaapi vendor=unknown decode=hw quality=driver-default vod 720p60": {
+    "scaleFilter": {
+      "name": "scale_vaapi=format=nv12,scale_vaapi"
+    },
+    "inputOptions": [
+      "-hwaccel vaapi",
+      "-vaapi_device /dev/dri/renderD128",
+      "-hwaccel_output_format vaapi"
+    ],
+    "outputOptions": [
+      "-b:v 3919999",
+      "-bufsize 7839998"
+    ]
+  },
+  "vaapi vendor=unknown decode=hw quality=driver-default vod 576p25": {
+    "scaleFilter": {
+      "name": "scale_vaapi=format=nv12,scale_vaapi"
+    },
+    "inputOptions": [
+      "-hwaccel vaapi",
+      "-vaapi_device /dev/dri/renderD128",
+      "-hwaccel_output_format vaapi"
+    ],
+    "outputOptions": [
+      "-b:v 1885333",
+      "-bufsize 3770666"
+    ]
+  },
+  "vaapi vendor=unknown decode=hw quality=driver-default live stream 0 1080p30": {
+    "scaleFilter": {
+      "name": "scale_vaapi=format=nv12,scale_vaapi"
+    },
+    "inputOptions": [
+      "-hwaccel vaapi",
+      "-vaapi_device /dev/dri/renderD128",
+      "-hwaccel_output_format vaapi"
+    ],
+    "outputOptions": [
+      "-r:v:0 30",
+      "-profile:v:0 high",
+      "-level:v:0 3.1",
+      "-g:v:0 60",
+      "-b:v:0 5200000",
+      "-bufsize 10400000"
+    ]
+  },
+  "vaapi vendor=unknown decode=hw quality=driver-default live stream 1 720p30": {
+    "scaleFilter": {
+      "name": "scale_vaapi=format=nv12,scale_vaapi"
+    },
+    "inputOptions": [],
+    "outputOptions": [
+      "-r:v:1 30",
+      "-profile:v:1 high",
+      "-level:v:1 3.1",
+      "-g:v:1 60",
+      "-b:v:1 2800000",
+      "-bufsize 5600000"
+    ]
+  },
+  "vaapi vendor=unknown decode=hw quality=driver-default live stream 2 360p30": {
+    "scaleFilter": {
+      "name": "scale_vaapi=format=nv12,scale_vaapi"
+    },
+    "inputOptions": [],
+    "outputOptions": [
+      "-r:v:2 30",
+      "-profile:v:2 high",
+      "-level:v:2 3.1",
+      "-g:v:2 60",
+      "-b:v:2 780000",
+      "-bufsize 1560000"
+    ]
+  }
+}

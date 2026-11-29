@@ -1,0 +1,16 @@
+{
+    // type checks the tests only, they are run by node directly (type stripping)
+    "extends": "@tsconfig/node16/tsconfig.json",
+    "compilerOptions": {
+        "module": "nodenext",
+        "moduleResolution": "nodenext",
+        "target": "es2022",
+        "lib": ["es2023"],
+        "strict": true,
+        "noEmit": true,
+        "allowImportingTsExtensions": true,
+        "skipLibCheck": true,
+        "types": ["node"]
+    },
+    "include": ["./**/*.mts"]
+}

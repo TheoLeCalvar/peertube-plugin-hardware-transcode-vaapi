@@ -174,3 +174,45 @@ docker compose exec -u peertube peertube ffmpeg -hide_banner -init_hw_device cud
 | `Cannot load libcuda.so.1` | The container has no access to the GPU, check the NVIDIA Container Toolkit and the `deploy` section |
 | `Cannot load libnvidia-encode.so.1` | The NVENC library is not exposed, add `video` to `NVIDIA_DRIVER_CAPABILITIES` |
 | `No capable devices found` / `OpenEncodeSessionEx failed` | The GPU does not support NVENC, or the driver limit of concurrent encoding sessions is reached |
+
+# Development
+
+## Tests
+
+Tests use the Node.js test runner and need Node.js 22.18 or later (they are TypeScript files run with type stripping). They run against the built plugin (`dist/main.js`), with PeerTube's managers mocked.
+
+```bash
+npm test
+```
+
+| File | Checks |
+|---|---|
+| `test/backends.test.mts` | Exact VOD and live options of each backend, with software and hardware decode, hardware init only on the first live stream |
+| `test/quality.test.mts` | Quality presets per backend and VAAPI vendor, vendor detection |
+| `test/bitrate.test.mts` | Target bitrate per resolution and FPS, interpolation between tiers, input bitrate cap |
+| `test/hardware-decode.test.mts` | Hardware decode probe (ffmpeg mocked), cache per format, fallback, timeout |
+| `test/settings.test.mts` | Registered settings, parsing of stored values, settings changes without restart |
+| `test/migrations.test.mts` | Settings stored by previous versions (fixtures per version), quality conversion |
+| `test/snapshot.test.mts` | Options of every combination of settings, compared to `test/__snapshots__/encoder-options.json` |
+| `test/ffmpeg.test.mts` | Every generated option, value and filter exists in the installed ffmpeg (skipped without ffmpeg), real GPU transcoding (opt-in) |
+| `test/package.test.mts` | Packaging, changelog section for the current version |
+
+When the generated options change on purpose, review the snapshot failure, then update it with `npm run test:update-snapshots` and commit the snapshot with the change.
+
+When a release changes a setting (name, type or values), add the settings stored by the last version using the old format to the fixtures of `test/migrations.test.mts`, with a test of the conversion.
+
+`FFMPEG_PATH` selects the ffmpeg used by the ffmpeg checks. The CI uses the one of the official PeerTube image.
+
+### On a GPU
+
+`TEST_GPU` runs real transcodes of generated test videos (8 and 10 bits H.264, 10 bits HEVC) with the commands PeerTube builds, VOD and a 3 renditions live, with software and hardware decode, and checks the outputs with ffprobe. It needs `ffmpeg` and `ffprobe` with `libx264` (and `libx265` for HEVC).
+
+```bash
+TEST_GPU=vaapi npm run test:gpu
+```
+
+```bash
+TEST_GPU=nvenc npm run test:gpu
+```
+
+`TEST_VAAPI_DEVICE` and `TEST_CUDA_DEVICE` select the device (default `/dev/dri/renderD128` and `0`).
