@@ -124,6 +124,8 @@ describe('reading settings', () => {
         ['', 2_800_000],
         ['abc', 2_800_000],
         ['0', 2_800_000],
+        ['-5', 2_800_000],
+        [-1_000_000, 2_800_000],
         [undefined, 2_800_000]
     ] as const) {
         it(`base-bitrate-720 ${JSON.stringify(value)} -> ${expected}`, async t => {
@@ -132,10 +134,6 @@ describe('reading settings', () => {
         })
     }
 
-    it('a negative bitrate falls back to the default', { todo: 'parseInt("-5") is truthy, -5 is used as bitrate' }, async t => {
-        const p = await loadPlugin(t, { storedSettings: { 'base-bitrate-720': '-5' } })
-        assert.ok((await p.vod('vaapi', { resolution: 720, fps: 30 })).outputOptions!.includes('-b:v 2800000'))
-    })
 
     it('every resolution reads its own bitrate setting', async t => {
         const storedSettings = Object.fromEntries(BITRATE_RESOLUTIONS.map((r, i) => [`base-bitrate-${r}`, String(1_000_000 + i)]))

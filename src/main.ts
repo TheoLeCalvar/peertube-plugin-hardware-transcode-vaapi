@@ -318,6 +318,12 @@ function stringSetting(value : SettingValue | undefined, defaultValue : string) 
     return typeof value === 'string' && value.trim() !== '' ? value.trim() : defaultValue
 }
 
+// 0, negative and non numeric values are replaced by the default
+function bitrateSetting(value : SettingValue | undefined, defaultValue : number) : number {
+    const bitrate = parseInt(value as string)
+    return bitrate > 0 ? bitrate : defaultValue
+}
+
 // Versions up to 0.3.0 stored the VAAPI quality level of Intel GPUs: -1 (automatic) or 1 (best) to 7 (fastest).
 // Automatic becomes balanced: same as the Intel and NVIDIA defaults, and better than the AMD one (speed).
 function qualitySetting(value : SettingValue | undefined) : QualityPreset {
@@ -346,8 +352,7 @@ async function loadSettings(settingsManager: PluginSettingsManager) {
 
     for (const [resolution, bitrate] of DEFAULT_BITRATES) {
         const key = `base-bitrate-${resolution}`
-        const storedValue = await settingsManager.getSetting(key) as string
-        pluginSettings.baseBitrate.set(resolution, parseInt(storedValue) || bitrate)
+        pluginSettings.baseBitrate.set(resolution, bitrateSetting(await settingsManager.getSetting(key), bitrate))
         logger.info(`Bitrate ${printResolution(resolution)}: ${pluginSettings.baseBitrate.get(resolution)}`)
     }
 
