@@ -19,7 +19,7 @@ const DEFAULT_BITRATES: Record<number, number> = {
 }
 
 /** -b:v value of the VOD options */
-async function bitrate(p: Awaited<ReturnType<typeof loadPlugin>>, params: Record<string, number>, backend: BackendName = 'vaapi') {
+async function bitrate(p: Awaited<ReturnType<typeof loadPlugin>>, params: Record<string, number | undefined>, backend: BackendName = 'vaapi') {
     const options = (await p.vod(backend, params)).outputOptions!
     const value = options.find(o => o.startsWith('-b:v '))!.split(' ')[1]
     const bufsize = options.find(o => o.startsWith('-bufsize:v '))!.split(' ')[1]
@@ -61,6 +61,11 @@ describe('target bitrate', () => {
         assert.equal(await bitrate(p, { resolution: 1080, fps: 30, inputBitrate: 1_234_567 }), 1_234_567)
         assert.equal(await bitrate(p, { resolution: 1080, fps: 30, inputBitrate: 5_200_001 }), 5_200_000)
     })
+
+    it('ignores an undefined input bitrate', async t => {
+        const p = await loadPlugin(t)
+        assert.equal(await bitrate(p, { resolution: 1080, fps: 30, inputBitrate: undefined }), 5_200_000)
+    });
 
     it('is the same for VOD and live', async t => {
         const p = await loadPlugin(t)

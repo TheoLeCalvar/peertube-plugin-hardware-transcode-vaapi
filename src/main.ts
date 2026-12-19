@@ -466,7 +466,8 @@ function testHardwareDecode(backend : Backend, input : string, streamIndex : num
 async function vodBuilder(backend : Backend, params: EncoderOptionsBuilderParams) : Promise<EncoderOptions> {
     const { input, inputProbe, resolution, fps, streamNum, inputBitrate } = params
     const streamSuffix = streamNum == undefined ? '' : `:${streamNum}`
-    const targetBitrate = Math.min(getTargetBitrate(resolution, fps), inputBitrate)
+    const calculatedBitrate = getTargetBitrate(resolution, fps);
+    const targetBitrate = Math.min(calculatedBitrate, inputBitrate) || calculatedBitrate;
     const hardwareDecode = await useHardwareDecode(backend, input, inputProbe)
 
     logger.info(`Building ${backend.profile} encoder options, received ${JSON.stringify(params, ignoreProbe)}`)
@@ -489,7 +490,8 @@ async function vodBuilder(backend : Backend, params: EncoderOptionsBuilderParams
 async function liveBuilder(backend : Backend, params: EncoderOptionsBuilderParams) : Promise<EncoderOptions> {
     const { input, inputProbe, resolution, fps, streamNum, inputBitrate } = params
     const streamSuffix = streamNum == undefined ? '' : `:${streamNum}`
-    const targetBitrate = Math.min(getTargetBitrate(resolution, fps), inputBitrate)
+    const calculatedBitrate = getTargetBitrate(resolution, fps);
+    const targetBitrate = Math.min(calculatedBitrate, inputBitrate) || calculatedBitrate;
     const hardwareDecode = await useHardwareDecode(backend, input, inputProbe)
 
     logger.info(`Building ${backend.profile} live encoder options, received ${JSON.stringify(params, ignoreProbe)}`)
