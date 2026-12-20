@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.5.2 - 2026-12-20
+
+- When the probe returns an undefined bitrate the code would fail. This release correctly fallback to computed bitrate when the probe cannot extract the bitrate. Fix submitted by @asonix.
+
 ## 0.5.1 - 2026-11-29
 
 ### Fixed
